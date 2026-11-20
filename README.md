@@ -1,8 +1,8 @@
 # Datos fiscales de México · datos abiertos de Cumplida
 
 Conjuntos de datos fiscales de fuente oficial, en **JSON** y **CSV**, listos para usar en una hoja de cálculo, un
-programa o un modelo. Cada registro lleva su `fuente`, su `url` oficial, su `fecha_de_publicacion` y la
-`fecha_de_consulta`.
+programa o un modelo. Cada registro lleva su `fuente`, su `url` oficial y su `fecha_de_publicacion`; la
+`fecha_de_consulta` va en cada fila del CSV y en la cabecera del JSON.
 
 *Open Mexican tax datasets (JSON and CSV) from official sources: SAT audit criteria (Plan Maestro 2026), monthly
 INPC, surcharge rates and the RESICO individual tax table. Each record carries its official source and dates.*
@@ -11,7 +11,7 @@ INPC, surcharge rates and the RESICO individual tax table. Each record carries i
 
 | Archivo | Qué contiene | Registros | Fuente oficial |
 | --- | --- | --- | --- |
-| [`plan-maestro-2026-criterios`](datos/plan-maestro-2026-criterios.json) ([CSV](datos/plan-maestro-2026-criterios.csv)) | Las once conductas por las que el SAT auditará principalmente, con el texto literal del Plan Maestro 2026 (apartado 2). | 11 | [SAT, Plan Maestro 2026](https://www.gob.mx/sat/documentos/plan-maestro-2026) (26 de enero de 2026) |
+| [`plan-maestro-2026-criterios`](datos/plan-maestro-2026-criterios.json) ([CSV](datos/plan-maestro-2026-criterios.csv)) | Las once conductas por las que el SAT programa principalmente sus auditorías, con el texto literal del Plan Maestro 2026 (apartado 2). Explicadas una por una en [cumplida.com/criterios-de-auditoria-del-sat](https://cumplida.com/criterios-de-auditoria-del-sat). | 11 | [SAT, Plan Maestro 2026](https://www.gob.mx/sat/documentos/plan-maestro-2026) (26 de enero de 2026) |
 | [`inpc-mensual`](datos/inpc-mensual.json) ([CSV](datos/inpc-mensual.csv)) | El Índice Nacional de Precios al Consumidor de cada mes, con los tres decimales del DOF; base segunda quincena de julio de 2018 = 100. Julio de 2018 a octubre de 2026. | 100 | INEGI, publicado en el DOF (una nota por mes) |
 | [`tasas-de-recargos`](datos/tasas-de-recargos.json) ([CSV](datos/tasas-de-recargos.csv)) | La tasa mensual de recargos en prórroga de cada ejercicio y la de mora (incrementada en 50 %, artículo 21 del CFF). 2022 a 2027. | 6 | Ley de Ingresos de la Federación de cada ejercicio, DOF |
 | [`tarifa-resico-personas-fisicas`](datos/tarifa-resico-personas-fisicas.json) ([CSV](datos/tarifa-resico-personas-fisicas.csv)) | La tabla mensual del RESICO de personas físicas (artículo 113-E de la LISR), por ejercicio. 2022 a 2026. | 25 | LISR, Decreto del DOF del 12 de noviembre de 2021 |
