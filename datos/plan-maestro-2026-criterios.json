@@ -1,0 +1,105 @@
+{
+  "titulo": "Plan Maestro 2026 del SAT: las once conductas por las que se auditará principalmente",
+  "descripcion": "Texto literal de las once viñetas del apartado 2 del Plan Maestro 2026: «Se auditará principalmente a aquellos contribuyentes que realicen las siguientes conductas». El orden y la clave son de Cumplida; el texto es el del SAT.",
+  "documento": {
+    "url": "https://www.gob.mx/cms/uploads/attachment/file/1051620/PlanMaestroSAT2026.pdf",
+    "pagina": "https://www.gob.mx/sat/documentos/plan-maestro-2026",
+    "sha256_del_pdf": "20f1768dd3ada3eff47c934e60067c21213d53c5664060106b01018688eebc0b",
+    "paginas": 14,
+    "comunicado": "Comunicado 06/2026",
+    "tambien_en": "Comunicados 53/2025 y 01/2026"
+  },
+  "nota": "Que un contribuyente presente una conducta no significa que la autoridad vaya a iniciar una revisión.",
+  "fecha_de_consulta": "2026-11-19",
+  "licencia": "CC BY 4.0 — cite «Cumplida, datos-fiscales-mx» y la fuente oficial",
+  "registros": [
+    {
+      "numero": 1,
+      "clave": "FACTURERAS",
+      "conducta": "Celebren operaciones con factureras o nomineras.",
+      "fuente": "Servicio de Administración Tributaria (SAT), Plan Maestro 2026, apartado 2 «Esquema de fiscalización transparente y objetivo»",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1051620/PlanMaestroSAT2026.pdf",
+      "fecha_de_publicacion": "2026-01-26"
+    },
+    {
+      "numero": 2,
+      "clave": "PERDIDAS_RECURRENTES",
+      "conducta": "Presenten pérdidas fiscales recurrentes.",
+      "fuente": "Servicio de Administración Tributaria (SAT), Plan Maestro 2026, apartado 2 «Esquema de fiscalización transparente y objetivo»",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1051620/PlanMaestroSAT2026.pdf",
+      "fecha_de_publicacion": "2026-01-26"
+    },
+    {
+      "numero": 3,
+      "clave": "DEDUCCIONES",
+      "conducta": "Simulen o apliquen ilegalmente deducciones.",
+      "fuente": "Servicio de Administración Tributaria (SAT), Plan Maestro 2026, apartado 2 «Esquema de fiscalización transparente y objetivo»",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1051620/PlanMaestroSAT2026.pdf",
+      "fecha_de_publicacion": "2026-01-26"
+    },
+    {
+      "numero": 4,
+      "clave": "INGRESOS_NO_DECLARADOS",
+      "conducta": "Obtengan ingresos que no son declarados.",
+      "fuente": "Servicio de Administración Tributaria (SAT), Plan Maestro 2026, apartado 2 «Esquema de fiscalización transparente y objetivo»",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1051620/PlanMaestroSAT2026.pdf",
+      "fecha_de_publicacion": "2026-01-26"
+    },
+    {
+      "numero": 5,
+      "clave": "ESTIMULOS",
+      "conducta": "Abusen de estímulos fiscales.",
+      "fuente": "Servicio de Administración Tributaria (SAT), Plan Maestro 2026, apartado 2 «Esquema de fiscalización transparente y objetivo»",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1051620/PlanMaestroSAT2026.pdf",
+      "fecha_de_publicacion": "2026-01-26"
+    },
+    {
+      "numero": 6,
+      "clave": "COMPRAS_Y_VENTAS",
+      "conducta": "Presenten inconsistencias entre lo que importan o compran y lo que venden.",
+      "fuente": "Servicio de Administración Tributaria (SAT), Plan Maestro 2026, apartado 2 «Esquema de fiscalización transparente y objetivo»",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1051620/PlanMaestroSAT2026.pdf",
+      "fecha_de_publicacion": "2026-01-26"
+    },
+    {
+      "numero": 7,
+      "clave": "IMPORTACIONES_SUBVALUADAS",
+      "conducta": "Importen productos con precios por debajo del mercado, e incumplan con regulaciones o restricciones no arancelarias.",
+      "fuente": "Servicio de Administración Tributaria (SAT), Plan Maestro 2026, apartado 2 «Esquema de fiscalización transparente y objetivo»",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1051620/PlanMaestroSAT2026.pdf",
+      "fecha_de_publicacion": "2026-01-26"
+    },
+    {
+      "numero": 8,
+      "clave": "RETENCIONES_DE_EMPLEADOS",
+      "conducta": "No paguen retenciones por sus empleados.",
+      "fuente": "Servicio de Administración Tributaria (SAT), Plan Maestro 2026, apartado 2 «Esquema de fiscalización transparente y objetivo»",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1051620/PlanMaestroSAT2026.pdf",
+      "fecha_de_publicacion": "2026-01-26"
+    },
+    {
+      "numero": 9,
+      "clave": "PARAISOS_FISCALES",
+      "conducta": "Realicen operaciones a través de paraísos fiscales.",
+      "fuente": "Servicio de Administración Tributaria (SAT), Plan Maestro 2026, apartado 2 «Esquema de fiscalización transparente y objetivo»",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1051620/PlanMaestroSAT2026.pdf",
+      "fecha_de_publicacion": "2026-01-26"
+    },
+    {
+      "numero": 10,
+      "clave": "DEVOLUCIONES",
+      "conducta": "Soliciten devoluciones improcedentes.",
+      "fuente": "Servicio de Administración Tributaria (SAT), Plan Maestro 2026, apartado 2 «Esquema de fiscalización transparente y objetivo»",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1051620/PlanMaestroSAT2026.pdf",
+      "fecha_de_publicacion": "2026-01-26"
+    },
+    {
+      "numero": 11,
+      "clave": "TASA_EFECTIVA",
+      "conducta": "Paguen menos impuestos en tasa efectiva comparado con su sector.",
+      "fuente": "Servicio de Administración Tributaria (SAT), Plan Maestro 2026, apartado 2 «Esquema de fiscalización transparente y objetivo»",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1051620/PlanMaestroSAT2026.pdf",
+      "fecha_de_publicacion": "2026-01-26"
+    }
+  ]
+}

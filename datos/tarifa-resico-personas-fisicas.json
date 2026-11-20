@@ -1,0 +1,212 @@
+{
+  "titulo": "Tabla mensual del Régimen Simplificado de Confianza (RESICO) de personas físicas",
+  "descripcion": "Tasa aplicable a los ingresos mensuales efectivamente cobrados, sin IVA, según el artículo 113-E de la LISR, en su texto vigente del 1 de enero de 2022 al 31 de diciembre de 2026. Cada renglón aplica a los ingresos del mes hasta el monto indicado.",
+  "retencion_por_personas_morales": {
+    "tasa_pct": "1.25",
+    "fundamento": "LISR art. 113-J"
+  },
+  "fecha_de_consulta": "2026-11-19",
+  "licencia": "CC BY 4.0 — cite «Cumplida, datos-fiscales-mx» y la fuente oficial",
+  "registros": [
+    {
+      "ejercicio": 2022,
+      "ingresos_mensuales_hasta_mxn": "25000.00",
+      "tasa_pct": "1.00",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2022,
+      "ingresos_mensuales_hasta_mxn": "50000.00",
+      "tasa_pct": "1.10",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2022,
+      "ingresos_mensuales_hasta_mxn": "83333.33",
+      "tasa_pct": "1.50",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2022,
+      "ingresos_mensuales_hasta_mxn": "208333.33",
+      "tasa_pct": "2.00",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2022,
+      "ingresos_mensuales_hasta_mxn": "3500000.00",
+      "tasa_pct": "2.50",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2023,
+      "ingresos_mensuales_hasta_mxn": "25000.00",
+      "tasa_pct": "1.00",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2023,
+      "ingresos_mensuales_hasta_mxn": "50000.00",
+      "tasa_pct": "1.10",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2023,
+      "ingresos_mensuales_hasta_mxn": "83333.33",
+      "tasa_pct": "1.50",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2023,
+      "ingresos_mensuales_hasta_mxn": "208333.33",
+      "tasa_pct": "2.00",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2023,
+      "ingresos_mensuales_hasta_mxn": "3500000.00",
+      "tasa_pct": "2.50",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2024,
+      "ingresos_mensuales_hasta_mxn": "25000.00",
+      "tasa_pct": "1.00",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2024,
+      "ingresos_mensuales_hasta_mxn": "50000.00",
+      "tasa_pct": "1.10",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2024,
+      "ingresos_mensuales_hasta_mxn": "83333.33",
+      "tasa_pct": "1.50",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2024,
+      "ingresos_mensuales_hasta_mxn": "208333.33",
+      "tasa_pct": "2.00",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2024,
+      "ingresos_mensuales_hasta_mxn": "3500000.00",
+      "tasa_pct": "2.50",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2025,
+      "ingresos_mensuales_hasta_mxn": "25000.00",
+      "tasa_pct": "1.00",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2025,
+      "ingresos_mensuales_hasta_mxn": "50000.00",
+      "tasa_pct": "1.10",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2025,
+      "ingresos_mensuales_hasta_mxn": "83333.33",
+      "tasa_pct": "1.50",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2025,
+      "ingresos_mensuales_hasta_mxn": "208333.33",
+      "tasa_pct": "2.00",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2025,
+      "ingresos_mensuales_hasta_mxn": "3500000.00",
+      "tasa_pct": "2.50",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2026,
+      "ingresos_mensuales_hasta_mxn": "25000.00",
+      "tasa_pct": "1.00",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2026,
+      "ingresos_mensuales_hasta_mxn": "50000.00",
+      "tasa_pct": "1.10",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2026,
+      "ingresos_mensuales_hasta_mxn": "83333.33",
+      "tasa_pct": "1.50",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2026,
+      "ingresos_mensuales_hasta_mxn": "208333.33",
+      "tasa_pct": "2.00",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    },
+    {
+      "ejercicio": 2026,
+      "ingresos_mensuales_hasta_mxn": "3500000.00",
+      "tasa_pct": "2.50",
+      "fuente": "Ley del Impuesto sobre la Renta, artículo 113-E (Decreto publicado en el DOF el 12 de noviembre de 2021)",
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5635286&fecha=12/11/2021",
+      "fecha_de_publicacion": "2021-11-12"
+    }
+  ]
+}
