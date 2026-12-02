@@ -10,15 +10,17 @@
 
 <h1 align="center">datos-fiscales-mx</h1>
 
-<p align="center">Datos fiscales de fuente oficial en JSON y CSV: Plan Maestro 2026, INPC, tasas de recargos y tarifa del RESICO.</p>
+<p align="center">Datos fiscales de fuente oficial en JSON, CSV y Excel: tarifas del ISR y del RESICO, UMA, salarios mínimos, INPC, recargos, cuotas del IMSS y el calendario fiscal 2027.</p>
 
 <p align="center">
   <a href="https://github.com/Cumplida/datos-fiscales-mx/blob/main/LICENSE"><img alt="Licencia" src="https://img.shields.io/badge/licencia-CC%20BY%204.0-1a2b4a?style=flat-square&labelColor=67645c"></a>
-  <a href="https://github.com/Cumplida/datos-fiscales-mx/blob/main/CITATION.cff"><img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-2026--11--19-1a2b4a?style=flat-square&labelColor=67645c"></a>
+  <a href="https://github.com/Cumplida/datos-fiscales-mx/blob/main/CITATION.cff"><img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-2026--12--01-1a2b4a?style=flat-square&labelColor=67645c"></a>
   <a href="https://github.com/Cumplida/datos-fiscales-mx/tree/main/datos"><img alt="Formatos" src="https://img.shields.io/badge/formatos-JSON%20%C2%B7%20CSV-1a2b4a?style=flat-square&labelColor=67645c"></a>
 </p>
 
 <p align="center">
+  <a href="https://cumplida.github.io/datos-fiscales-mx/">Tablas en línea</a> ·
+  <a href="https://cumplida.github.io/datos-fiscales-mx/calendario.html">Calendario fiscal 2027</a> ·
   <a href="#conjuntos">Conjuntos</a> ·
   <a href="#cómo-se-verificó">Cómo se verificó</a> ·
   <a href="#cómo-citar">Cómo citar</a>
@@ -226,6 +228,9 @@ Cumplida es software de auditoría y cumplimiento fiscal para despachos contable
 | [rfc-mx](https://github.com/Cumplida/rfc-mx) | Valida RFC y CURP con su dígito verificador y explica por qué no son válidos. JavaScript, Python y línea de comandos. | Contadores y fiscalistas · Quienes programan |
 | [dias-habiles-fiscales](https://github.com/Cumplida/dias-habiles-fiscales) | Cuenta plazos fiscales en días hábiles conforme al artículo 12 del CFF, con los días inhábiles del SAT. JavaScript y Python. | Contadores y fiscalistas · Quienes programan |
 | [recargos-y-actualizacion](https://github.com/Cumplida/recargos-y-actualizacion) | Calcula la actualización y los recargos de una contribución (CFF 17-A y 21) con el INPC y las tasas oficiales. JavaScript y Python. | Contadores y fiscalistas · Quienes programan |
+| [listas-69b-mx](https://github.com/Cumplida/listas-69b-mx) | Las listas de los artículos 69 y 69-B del CFF publicadas por el SAT, normalizadas y con historial. | Contadores y fiscalistas · Quienes programan |
+| [cfdi-lector](https://github.com/Cumplida/cfdi-lector) | Lee CFDI 4.0 y 3.3 (ingreso, egreso, traslado, pago y nómina) con sus complementos y los entrega como datos. JavaScript, Python y línea de comandos. | Quienes programan |
+| [xml-a-excel](https://github.com/Cumplida/xml-a-excel) | Convierte los XML de sus CFDI, sueltos o en ZIP, a un Excel con comprobantes, conceptos, pagos, nómina y resumen por mes. En su navegador, sin subir nada. | Contadores y fiscalistas |
 
 <sub>© 2026 Cumplida · Zapopan, Jalisco, México · Licencia de este repositorio: [CC BY 4.0](LICENSE) · No constituye asesoría fiscal ni legal.</sub>
 <!-- /cumplida:pie -->
