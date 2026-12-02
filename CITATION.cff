@@ -1,17 +1,21 @@
 cff-version: 1.2.0
-message: "Si usa estos datos, cite a Cumplida y la fuente oficial de cada conjunto."
+message: "Si usa este repositorio, cítelo como se indica aquí. Autor: Cumplida."
 type: dataset
 title: "datos-fiscales-mx: datos fiscales abiertos de México"
 abstract: >-
   Conjuntos de datos fiscales de fuente oficial en JSON y CSV: criterios del Plan Maestro 2026 del SAT, INPC mensual,
   tasas de recargos y tabla mensual del RESICO de personas físicas, cada registro con su fuente y sus fechas.
 authors:
-  - name: Cumplida
+  - name: "Cumplida"
     website: "https://cumplida.com"
-    email: hola@cumplida.com
+    email: "hola@cumplida.com"
+    city: "Zapopan"
+    region: "Jalisco"
+    country: "MX"
 date-released: 2026-11-19
 version: "2026-11-19"
-repository: "https://github.com/Cumplida/datos-fiscales-mx"
+repository-code: "https://github.com/Cumplida/datos-fiscales-mx"
+url: "https://github.com/Cumplida/datos-fiscales-mx"
 license: CC-BY-4.0
 keywords:
   - México
