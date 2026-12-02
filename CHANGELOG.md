@@ -4,6 +4,10 @@ Cada versión se nombra por su fecha de consulta de las fuentes oficiales.
 
 ## Sin publicar
 
+### Corregido
+
+- Calendario fiscal 2027: el corrimiento al día hábil siguiente se funda en el **quinto** párrafo del artículo 12 del CFF, no en el sexto (el artículo vigente desde el 1 de enero de 2022 tiene siete párrafos). Se corrige en la descripción del JSON, en la copia de descarga y en el libro de Excel.
+
 ## 2026-12-01
 
 Tablas e indicadores de 2026 y lo publicado para 2027, calendario fiscal 2027, libro de Excel y página para consultarlos.

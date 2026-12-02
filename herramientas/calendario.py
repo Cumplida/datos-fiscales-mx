@@ -266,7 +266,7 @@ def main() -> None:
         "descripcion": ("Fechas de 2027 de las obligaciones fiscales recurrentes con fecha en ley, por régimen: pagos "
                         "mensuales del día 17, DIOT, declaraciones anuales del ejercicio 2026, PTU e informativas. "
                         "Cada fecha de ley que cae en día inhábil se corre al siguiente día hábil (CFF, artículo 12, "
-                        "sexto párrafo), contando sábados, domingos y los días de descanso del primer párrafo del "
+                        "quinto párrafo), contando sábados, domingos y los días de descanso del primer párrafo del "
                         "artículo 12. La PTU se cuenta en días naturales (LFT, artículo 122) y no se corre."),
         "aviso": ("La RMF para 2027 aún no se publica. Su regla 2.1.6 puede declarar días inhábiles del SAT en 2027 "
                   "(en 2026 lo fueron el 2 y 3 de abril y el 2 de noviembre); si uno coincide con una de estas fechas, "
