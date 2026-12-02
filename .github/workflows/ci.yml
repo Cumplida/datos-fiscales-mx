@@ -1,0 +1,26 @@
+name: Pruebas
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  datos:
+    name: Datos, calendario y Excel (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Dependencias de las pruebas
+        run: pip install jsonschema openpyxl
+      - name: Esquemas, tarifas continuas, calendario en día hábil y Excel igual al JSON
+        run: python -m unittest discover -s pruebas -v

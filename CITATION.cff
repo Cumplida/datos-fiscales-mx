@@ -4,7 +4,8 @@ type: dataset
 title: "datos-fiscales-mx: datos fiscales abiertos de México"
 abstract: >-
   Conjuntos de datos fiscales de fuente oficial en JSON y CSV: criterios del Plan Maestro 2026 del SAT, INPC mensual,
-  tasas de recargos y tabla mensual del RESICO de personas físicas, cada registro con su fuente y sus fechas.
+  tasas de recargos, tarifas del ISR y del RESICO, subsidio para el empleo, UMA, salarios mínimos, cuotas del IMSS,
+  tipo de cambio del DOF y calendario fiscal 2027, cada registro con su fuente y sus fechas.
 authors:
   - name: "Cumplida"
     website: "https://cumplida.com"
@@ -12,8 +13,8 @@ authors:
     city: "Zapopan"
     region: "Jalisco"
     country: "MX"
-date-released: 2026-11-19
-version: "2026-11-19"
+date-released: 2026-12-01
+version: "2026-12-01"
 repository-code: "https://github.com/Cumplida/datos-fiscales-mx"
 url: "https://github.com/Cumplida/datos-fiscales-mx"
 license: CC-BY-4.0

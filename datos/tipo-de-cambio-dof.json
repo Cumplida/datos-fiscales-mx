@@ -1,0 +1,2897 @@
+{
+  "titulo": "Tipo de cambio peso-dólar publicado en el DOF",
+  "descripcion": "Tipo de cambio para solventar obligaciones denominadas en dólares de los EUA pagaderas en la República Mexicana que el Banco de México determina y publica en el Diario Oficial de la Federación; una fila por cada día de publicación, del 2 de enero de 2025 al día de consulta. Para determinar contribuciones, cuando no hubo adquisición de la moneda, se usa el publicado el día anterior a aquél en que se causen; si ese día no se publicó, el último anterior (CFF, artículo 20).",
+  "fundamento": "Código Fiscal de la Federación, artículo 20",
+  "fuente": "Banco de México, publicado en el Diario Oficial de la Federación (indicadores del DOF)",
+  "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026",
+  "fecha_de_consulta": "2026-12-01",
+  "licencia": "CC BY 4.0 — cite «Cumplida, datos-fiscales-mx» y la fuente oficial",
+  "registros": [
+    {
+      "fecha_dof": "2025-01-02",
+      "pesos_por_dolar": "20.7862",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-03",
+      "pesos_por_dolar": "20.6917",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-06",
+      "pesos_por_dolar": "20.6708",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-07",
+      "pesos_por_dolar": "20.3195",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-08",
+      "pesos_por_dolar": "20.3440",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-09",
+      "pesos_por_dolar": "20.3823",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-10",
+      "pesos_por_dolar": "20.4742",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-13",
+      "pesos_por_dolar": "20.7045",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-14",
+      "pesos_por_dolar": "20.8012",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-15",
+      "pesos_por_dolar": "20.4820",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-16",
+      "pesos_por_dolar": "20.4875",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-17",
+      "pesos_por_dolar": "20.7732",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-20",
+      "pesos_por_dolar": "20.7180",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-21",
+      "pesos_por_dolar": "20.5430",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-22",
+      "pesos_por_dolar": "20.6358",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-23",
+      "pesos_por_dolar": "20.5397",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-24",
+      "pesos_por_dolar": "20.3943",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-27",
+      "pesos_por_dolar": "20.2255",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-28",
+      "pesos_por_dolar": "20.7002",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-29",
+      "pesos_por_dolar": "20.5668",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-30",
+      "pesos_por_dolar": "20.5677",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-01-31",
+      "pesos_por_dolar": "20.4497",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-04",
+      "pesos_por_dolar": "20.6068",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-05",
+      "pesos_por_dolar": "20.4268",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-06",
+      "pesos_por_dolar": "20.6363",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-07",
+      "pesos_por_dolar": "20.5125",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-10",
+      "pesos_por_dolar": "20.5512",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-11",
+      "pesos_por_dolar": "20.6693",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-12",
+      "pesos_por_dolar": "20.5680",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-13",
+      "pesos_por_dolar": "20.4917",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-14",
+      "pesos_por_dolar": "20.4978",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-17",
+      "pesos_por_dolar": "20.3082",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-18",
+      "pesos_por_dolar": "20.2830",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-19",
+      "pesos_por_dolar": "20.2617",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-20",
+      "pesos_por_dolar": "20.4208",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-21",
+      "pesos_por_dolar": "20.3733",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-24",
+      "pesos_por_dolar": "20.3448",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-25",
+      "pesos_por_dolar": "20.4640",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-26",
+      "pesos_por_dolar": "20.4683",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-27",
+      "pesos_por_dolar": "20.4277",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-02-28",
+      "pesos_por_dolar": "20.4722",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-03",
+      "pesos_por_dolar": "20.5080",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-04",
+      "pesos_por_dolar": "20.4333",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-05",
+      "pesos_por_dolar": "20.8518",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-06",
+      "pesos_por_dolar": "20.3893",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-07",
+      "pesos_por_dolar": "20.2777",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-10",
+      "pesos_por_dolar": "20.2830",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-11",
+      "pesos_por_dolar": "20.2922",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-12",
+      "pesos_por_dolar": "20.3388",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-13",
+      "pesos_por_dolar": "20.1828",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-14",
+      "pesos_por_dolar": "20.0848",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-18",
+      "pesos_por_dolar": "19.8693",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-19",
+      "pesos_por_dolar": "19.9845",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-20",
+      "pesos_por_dolar": "20.0553",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-21",
+      "pesos_por_dolar": "20.1345",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-24",
+      "pesos_por_dolar": "20.2163",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-25",
+      "pesos_por_dolar": "20.1123",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-26",
+      "pesos_por_dolar": "20.0762",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-27",
+      "pesos_por_dolar": "20.0963",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-28",
+      "pesos_por_dolar": "20.3182",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-03-31",
+      "pesos_por_dolar": "20.4003",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-01",
+      "pesos_por_dolar": "20.4380",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-02",
+      "pesos_por_dolar": "20.3587",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-03",
+      "pesos_por_dolar": "20.4568",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-04",
+      "pesos_por_dolar": "19.9708",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-07",
+      "pesos_por_dolar": "20.5010",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-08",
+      "pesos_por_dolar": "20.6947",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-09",
+      "pesos_por_dolar": "20.6867",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-10",
+      "pesos_por_dolar": "20.7653",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-11",
+      "pesos_por_dolar": "20.4920",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-14",
+      "pesos_por_dolar": "20.3363",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-15",
+      "pesos_por_dolar": "20.1025",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-16",
+      "pesos_por_dolar": "20.0213",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-21",
+      "pesos_por_dolar": "19.9737",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-22",
+      "pesos_por_dolar": "19.6718",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-23",
+      "pesos_por_dolar": "19.5688",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-24",
+      "pesos_por_dolar": "19.6278",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-25",
+      "pesos_por_dolar": "19.5825",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-28",
+      "pesos_por_dolar": "19.5478",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-29",
+      "pesos_por_dolar": "19.5723",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-04-30",
+      "pesos_por_dolar": "19.5868",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-02",
+      "pesos_por_dolar": "19.6095",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-05",
+      "pesos_por_dolar": "19.6570",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-06",
+      "pesos_por_dolar": "19.6365",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-07",
+      "pesos_por_dolar": "19.6785",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-08",
+      "pesos_por_dolar": "19.5880",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-09",
+      "pesos_por_dolar": "19.5642",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-12",
+      "pesos_por_dolar": "19.4912",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-13",
+      "pesos_por_dolar": "19.6162",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-14",
+      "pesos_por_dolar": "19.4373",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-15",
+      "pesos_por_dolar": "19.3630",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-16",
+      "pesos_por_dolar": "19.4780",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-19",
+      "pesos_por_dolar": "19.5147",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-20",
+      "pesos_por_dolar": "19.3723",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-21",
+      "pesos_por_dolar": "19.2648",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-22",
+      "pesos_por_dolar": "19.3198",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-23",
+      "pesos_por_dolar": "19.3227",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-26",
+      "pesos_por_dolar": "19.2748",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-27",
+      "pesos_por_dolar": "19.2188",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-28",
+      "pesos_por_dolar": "19.2338",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-29",
+      "pesos_por_dolar": "19.4000",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-05-30",
+      "pesos_por_dolar": "19.3280",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-02",
+      "pesos_por_dolar": "19.3858",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-03",
+      "pesos_por_dolar": "19.2338",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-04",
+      "pesos_por_dolar": "19.2638",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-05",
+      "pesos_por_dolar": "19.1932",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-06",
+      "pesos_por_dolar": "19.1700",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-09",
+      "pesos_por_dolar": "19.1317",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-10",
+      "pesos_por_dolar": "19.0595",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-11",
+      "pesos_por_dolar": "19.0518",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-12",
+      "pesos_por_dolar": "18.8790",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-13",
+      "pesos_por_dolar": "18.9068",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-16",
+      "pesos_por_dolar": "18.9302",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-17",
+      "pesos_por_dolar": "18.9083",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-18",
+      "pesos_por_dolar": "18.9872",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-19",
+      "pesos_por_dolar": "19.0047",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-20",
+      "pesos_por_dolar": "19.0898",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-23",
+      "pesos_por_dolar": "19.1458",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-24",
+      "pesos_por_dolar": "19.1527",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-25",
+      "pesos_por_dolar": "19.0267",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-26",
+      "pesos_por_dolar": "18.9203",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-27",
+      "pesos_por_dolar": "18.8928",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-06-30",
+      "pesos_por_dolar": "18.8483",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-01",
+      "pesos_por_dolar": "18.8332",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-02",
+      "pesos_por_dolar": "18.7650",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-03",
+      "pesos_por_dolar": "18.7540",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-04",
+      "pesos_por_dolar": "18.6652",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-07",
+      "pesos_por_dolar": "18.6327",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-08",
+      "pesos_por_dolar": "18.6698",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-09",
+      "pesos_por_dolar": "18.7140",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-10",
+      "pesos_por_dolar": "18.5733",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-11",
+      "pesos_por_dolar": "18.6267",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-14",
+      "pesos_por_dolar": "18.6595",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-15",
+      "pesos_por_dolar": "18.7510",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-16",
+      "pesos_por_dolar": "18.8397",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-17",
+      "pesos_por_dolar": "18.7178",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-18",
+      "pesos_por_dolar": "18.7685",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-21",
+      "pesos_por_dolar": "18.7200",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-22",
+      "pesos_por_dolar": "18.6455",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-23",
+      "pesos_por_dolar": "18.6212",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-24",
+      "pesos_por_dolar": "18.5735",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-25",
+      "pesos_por_dolar": "18.5538",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-28",
+      "pesos_por_dolar": "18.5570",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-29",
+      "pesos_por_dolar": "18.7267",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-30",
+      "pesos_por_dolar": "18.7642",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-07-31",
+      "pesos_por_dolar": "18.7960",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-01",
+      "pesos_por_dolar": "18.7963",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-04",
+      "pesos_por_dolar": "18.9160",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-05",
+      "pesos_por_dolar": "18.8783",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-06",
+      "pesos_por_dolar": "18.7620",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-07",
+      "pesos_por_dolar": "18.6192",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-08",
+      "pesos_por_dolar": "18.6765",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-11",
+      "pesos_por_dolar": "18.5518",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-12",
+      "pesos_por_dolar": "18.6683",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-13",
+      "pesos_por_dolar": "18.5657",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-14",
+      "pesos_por_dolar": "18.6353",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-15",
+      "pesos_por_dolar": "18.8137",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-18",
+      "pesos_por_dolar": "18.7295",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-19",
+      "pesos_por_dolar": "18.7840",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-20",
+      "pesos_por_dolar": "18.7982",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-21",
+      "pesos_por_dolar": "18.7572",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-22",
+      "pesos_por_dolar": "18.7737",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-25",
+      "pesos_por_dolar": "18.5950",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-26",
+      "pesos_por_dolar": "18.6368",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-27",
+      "pesos_por_dolar": "18.6843",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-28",
+      "pesos_por_dolar": "18.6912",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-08-29",
+      "pesos_por_dolar": "18.6522",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-01",
+      "pesos_por_dolar": "18.6440",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-02",
+      "pesos_por_dolar": "18.6460",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-03",
+      "pesos_por_dolar": "18.7072",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-04",
+      "pesos_por_dolar": "18.6873",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-05",
+      "pesos_por_dolar": "18.7577",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-08",
+      "pesos_por_dolar": "18.6792",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-09",
+      "pesos_por_dolar": "18.6550",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-10",
+      "pesos_por_dolar": "18.6353",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-11",
+      "pesos_por_dolar": "18.5920",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-12",
+      "pesos_por_dolar": "18.5287",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-15",
+      "pesos_por_dolar": "18.4757",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-17",
+      "pesos_por_dolar": "18.3635",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-18",
+      "pesos_por_dolar": "18.3257",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-19",
+      "pesos_por_dolar": "18.3610",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-22",
+      "pesos_por_dolar": "18.3892",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-23",
+      "pesos_por_dolar": "18.4082",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-24",
+      "pesos_por_dolar": "18.3232",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-25",
+      "pesos_por_dolar": "18.4312",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-26",
+      "pesos_por_dolar": "18.4457",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-29",
+      "pesos_por_dolar": "18.3825",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-09-30",
+      "pesos_por_dolar": "18.3507",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-01",
+      "pesos_por_dolar": "18.3342",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-02",
+      "pesos_por_dolar": "18.3477",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-03",
+      "pesos_por_dolar": "18.4843",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-06",
+      "pesos_por_dolar": "18.3902",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-07",
+      "pesos_por_dolar": "18.3528",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-08",
+      "pesos_por_dolar": "18.3762",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-09",
+      "pesos_por_dolar": "18.3477",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-10",
+      "pesos_por_dolar": "18.3830",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-13",
+      "pesos_por_dolar": "18.5567",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-14",
+      "pesos_por_dolar": "18.4400",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-15",
+      "pesos_por_dolar": "18.5220",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-16",
+      "pesos_por_dolar": "18.4808",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-17",
+      "pesos_por_dolar": "18.4108",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-20",
+      "pesos_por_dolar": "18.4070",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-21",
+      "pesos_por_dolar": "18.4032",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-22",
+      "pesos_por_dolar": "18.4252",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-23",
+      "pesos_por_dolar": "18.4333",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-24",
+      "pesos_por_dolar": "18.4033",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-27",
+      "pesos_por_dolar": "18.3948",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-28",
+      "pesos_por_dolar": "18.3892",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-29",
+      "pesos_por_dolar": "18.4145",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-30",
+      "pesos_por_dolar": "18.4072",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-10-31",
+      "pesos_por_dolar": "18.5380",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-03",
+      "pesos_por_dolar": "18.5725",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-04",
+      "pesos_por_dolar": "18.4835",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-05",
+      "pesos_por_dolar": "18.6133",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-06",
+      "pesos_por_dolar": "18.5947",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-07",
+      "pesos_por_dolar": "18.6233",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-10",
+      "pesos_por_dolar": "18.5000",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-11",
+      "pesos_por_dolar": "18.3922",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-12",
+      "pesos_por_dolar": "18.3333",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-13",
+      "pesos_por_dolar": "18.2982",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-14",
+      "pesos_por_dolar": "18.2805",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-18",
+      "pesos_por_dolar": "18.3262",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-19",
+      "pesos_por_dolar": "18.3728",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-20",
+      "pesos_por_dolar": "18.3410",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-21",
+      "pesos_por_dolar": "18.3550",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-24",
+      "pesos_por_dolar": "18.4965",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-25",
+      "pesos_por_dolar": "18.4997",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-26",
+      "pesos_por_dolar": "18.4308",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-27",
+      "pesos_por_dolar": "18.3560",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-11-28",
+      "pesos_por_dolar": "18.3467",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-01",
+      "pesos_por_dolar": "18.3075",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-02",
+      "pesos_por_dolar": "18.2757",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-03",
+      "pesos_por_dolar": "18.2910",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-04",
+      "pesos_por_dolar": "18.2642",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-05",
+      "pesos_por_dolar": "18.2293",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-08",
+      "pesos_por_dolar": "18.1860",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-09",
+      "pesos_por_dolar": "18.2367",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-10",
+      "pesos_por_dolar": "18.1940",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-11",
+      "pesos_por_dolar": "18.2085",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-15",
+      "pesos_por_dolar": "18.0543",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-16",
+      "pesos_por_dolar": "17.9925",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-17",
+      "pesos_por_dolar": "17.9525",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-18",
+      "pesos_por_dolar": "18.0200",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-19",
+      "pesos_por_dolar": "17.9792",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-22",
+      "pesos_por_dolar": "18.0065",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-23",
+      "pesos_por_dolar": "17.9785",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-24",
+      "pesos_por_dolar": "17.9332",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-26",
+      "pesos_por_dolar": "17.9248",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-29",
+      "pesos_por_dolar": "17.9042",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-30",
+      "pesos_por_dolar": "17.9667",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2025-12-31",
+      "pesos_por_dolar": "17.9528",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-02",
+      "pesos_por_dolar": "18.0012",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-05",
+      "pesos_por_dolar": "17.8803",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-06",
+      "pesos_por_dolar": "17.8905",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-07",
+      "pesos_por_dolar": "17.9697",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-08",
+      "pesos_por_dolar": "17.9587",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-09",
+      "pesos_por_dolar": "17.9807",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-12",
+      "pesos_por_dolar": "17.9842",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-13",
+      "pesos_por_dolar": "17.9075",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-14",
+      "pesos_por_dolar": "17.8540",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-15",
+      "pesos_por_dolar": "17.8167",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-16",
+      "pesos_por_dolar": "17.6897",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-19",
+      "pesos_por_dolar": "17.6867",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-20",
+      "pesos_por_dolar": "17.5990",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-21",
+      "pesos_por_dolar": "17.6008",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-22",
+      "pesos_por_dolar": "17.4520",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-23",
+      "pesos_por_dolar": "17.4828",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-26",
+      "pesos_por_dolar": "17.4545",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-27",
+      "pesos_por_dolar": "17.2830",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-28",
+      "pesos_por_dolar": "17.2357",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-29",
+      "pesos_por_dolar": "17.2322",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-01-30",
+      "pesos_por_dolar": "17.2532",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-03",
+      "pesos_por_dolar": "17.3310",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-04",
+      "pesos_por_dolar": "17.2350",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-05",
+      "pesos_por_dolar": "17.2925",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-06",
+      "pesos_por_dolar": "17.4070",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-09",
+      "pesos_por_dolar": "17.2988",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-10",
+      "pesos_por_dolar": "17.1907",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-11",
+      "pesos_por_dolar": "17.2315",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-12",
+      "pesos_por_dolar": "17.2155",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-13",
+      "pesos_por_dolar": "17.2000",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-16",
+      "pesos_por_dolar": "17.1798",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-17",
+      "pesos_por_dolar": "17.1723",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-18",
+      "pesos_por_dolar": "17.1753",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-19",
+      "pesos_por_dolar": "17.1392",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-20",
+      "pesos_por_dolar": "17.2700",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-23",
+      "pesos_por_dolar": "17.1722",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-24",
+      "pesos_por_dolar": "17.2162",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-25",
+      "pesos_por_dolar": "17.1910",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-26",
+      "pesos_por_dolar": "17.1700",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-02-27",
+      "pesos_por_dolar": "17.2563",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-02",
+      "pesos_por_dolar": "17.2193",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-03",
+      "pesos_por_dolar": "17.3485",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-04",
+      "pesos_por_dolar": "17.7228",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-05",
+      "pesos_por_dolar": "17.5445",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-06",
+      "pesos_por_dolar": "17.6770",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-09",
+      "pesos_por_dolar": "17.7962",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-10",
+      "pesos_por_dolar": "17.7687",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-11",
+      "pesos_por_dolar": "17.5037",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-12",
+      "pesos_por_dolar": "17.6543",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-13",
+      "pesos_por_dolar": "17.8368",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-17",
+      "pesos_por_dolar": "17.9218",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-18",
+      "pesos_por_dolar": "17.6922",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-19",
+      "pesos_por_dolar": "17.6690",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-20",
+      "pesos_por_dolar": "17.8117",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-23",
+      "pesos_por_dolar": "17.8998",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-24",
+      "pesos_por_dolar": "17.7780",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-25",
+      "pesos_por_dolar": "17.8047",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-26",
+      "pesos_por_dolar": "17.7548",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-27",
+      "pesos_por_dolar": "17.7957",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-30",
+      "pesos_por_dolar": "18.0667",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-03-31",
+      "pesos_por_dolar": "18.1033",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-01",
+      "pesos_por_dolar": "18.0033",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-06",
+      "pesos_por_dolar": "17.8117",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-07",
+      "pesos_por_dolar": "17.7932",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-08",
+      "pesos_por_dolar": "17.7580",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-09",
+      "pesos_por_dolar": "17.4157",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-10",
+      "pesos_por_dolar": "17.3593",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-13",
+      "pesos_por_dolar": "17.3033",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-14",
+      "pesos_por_dolar": "17.3470",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-15",
+      "pesos_por_dolar": "17.2688",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-16",
+      "pesos_por_dolar": "17.2623",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-17",
+      "pesos_por_dolar": "17.2723",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-20",
+      "pesos_por_dolar": "17.2447",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-21",
+      "pesos_por_dolar": "17.3200",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-22",
+      "pesos_por_dolar": "17.3323",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-23",
+      "pesos_por_dolar": "17.3287",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-24",
+      "pesos_por_dolar": "17.3587",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-27",
+      "pesos_por_dolar": "17.4052",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-28",
+      "pesos_por_dolar": "17.3838",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-29",
+      "pesos_por_dolar": "17.4030",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-04-30",
+      "pesos_por_dolar": "17.4948",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-04",
+      "pesos_por_dolar": "17.5118",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-05",
+      "pesos_por_dolar": "17.5157",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-06",
+      "pesos_por_dolar": "17.3752",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-07",
+      "pesos_por_dolar": "17.2530",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-08",
+      "pesos_por_dolar": "17.2400",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-11",
+      "pesos_por_dolar": "17.2105",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-12",
+      "pesos_por_dolar": "17.1908",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-13",
+      "pesos_por_dolar": "17.2520",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-14",
+      "pesos_por_dolar": "17.1878",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-15",
+      "pesos_por_dolar": "17.2130",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-18",
+      "pesos_por_dolar": "17.3477",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-19",
+      "pesos_por_dolar": "17.2928",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-20",
+      "pesos_por_dolar": "17.3968",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-21",
+      "pesos_por_dolar": "17.2938",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-22",
+      "pesos_por_dolar": "17.3305",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-25",
+      "pesos_por_dolar": "17.3213",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-26",
+      "pesos_por_dolar": "17.2720",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-27",
+      "pesos_por_dolar": "17.3232",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-28",
+      "pesos_por_dolar": "17.3793",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-05-29",
+      "pesos_por_dolar": "17.3213",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-01",
+      "pesos_por_dolar": "17.3505",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-02",
+      "pesos_por_dolar": "17.3780",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-03",
+      "pesos_por_dolar": "17.2945",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-04",
+      "pesos_por_dolar": "17.3328",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-05",
+      "pesos_por_dolar": "17.2888",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-08",
+      "pesos_por_dolar": "17.4755",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-09",
+      "pesos_por_dolar": "17.4453",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-10",
+      "pesos_por_dolar": "17.4312",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-11",
+      "pesos_por_dolar": "17.3898",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-12",
+      "pesos_por_dolar": "17.3833",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-15",
+      "pesos_por_dolar": "17.2067",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-16",
+      "pesos_por_dolar": "17.2008",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-17",
+      "pesos_por_dolar": "17.2023",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-18",
+      "pesos_por_dolar": "17.1892",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-19",
+      "pesos_por_dolar": "17.3688",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-22",
+      "pesos_por_dolar": "17.3247",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-23",
+      "pesos_por_dolar": "17.3480",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-24",
+      "pesos_por_dolar": "17.5505",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-25",
+      "pesos_por_dolar": "17.6213",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-26",
+      "pesos_por_dolar": "17.5260",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-29",
+      "pesos_por_dolar": "17.4700",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-06-30",
+      "pesos_por_dolar": "17.5053",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-01",
+      "pesos_por_dolar": "17.4693",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-02",
+      "pesos_por_dolar": "17.5368",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-03",
+      "pesos_por_dolar": "17.4725",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-06",
+      "pesos_por_dolar": "17.4758",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-07",
+      "pesos_por_dolar": "17.4342",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-08",
+      "pesos_por_dolar": "17.4958",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-09",
+      "pesos_por_dolar": "17.5993",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-10",
+      "pesos_por_dolar": "17.5350",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-13",
+      "pesos_por_dolar": "17.4842",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-14",
+      "pesos_por_dolar": "17.5023",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-15",
+      "pesos_por_dolar": "17.4278",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-16",
+      "pesos_por_dolar": "17.3910",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-17",
+      "pesos_por_dolar": "17.4418",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-20",
+      "pesos_por_dolar": "17.5242",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-21",
+      "pesos_por_dolar": "17.4315",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-22",
+      "pesos_por_dolar": "17.3975",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-23",
+      "pesos_por_dolar": "17.3973",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-24",
+      "pesos_por_dolar": "17.5130",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-27",
+      "pesos_por_dolar": "17.4635",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-28",
+      "pesos_por_dolar": "17.4440",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-29",
+      "pesos_por_dolar": "17.4312",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-30",
+      "pesos_por_dolar": "17.5133",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-07-31",
+      "pesos_por_dolar": "17.3562",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-03",
+      "pesos_por_dolar": "17.3288",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-04",
+      "pesos_por_dolar": "17.3317",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-05",
+      "pesos_por_dolar": "17.2717",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-06",
+      "pesos_por_dolar": "17.2317",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-07",
+      "pesos_por_dolar": "17.2195",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-10",
+      "pesos_por_dolar": "17.1387",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-11",
+      "pesos_por_dolar": "17.1408",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-12",
+      "pesos_por_dolar": "17.1092",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-13",
+      "pesos_por_dolar": "17.0627",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-14",
+      "pesos_por_dolar": "17.0530",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-17",
+      "pesos_por_dolar": "17.0218",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-18",
+      "pesos_por_dolar": "17.0245",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-19",
+      "pesos_por_dolar": "17.0638",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-20",
+      "pesos_por_dolar": "16.9593",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-21",
+      "pesos_por_dolar": "16.9583",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-24",
+      "pesos_por_dolar": "16.9018",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-25",
+      "pesos_por_dolar": "16.9647",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-26",
+      "pesos_por_dolar": "16.9460",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-27",
+      "pesos_por_dolar": "16.9660",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-28",
+      "pesos_por_dolar": "16.9712",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-08-31",
+      "pesos_por_dolar": "17.0427",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-01",
+      "pesos_por_dolar": "17.0147",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-02",
+      "pesos_por_dolar": "16.9755",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-03",
+      "pesos_por_dolar": "16.9852",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-04",
+      "pesos_por_dolar": "16.9560",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-07",
+      "pesos_por_dolar": "16.8748",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-08",
+      "pesos_por_dolar": "16.9237",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-09",
+      "pesos_por_dolar": "16.9202",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-10",
+      "pesos_por_dolar": "16.8947",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-11",
+      "pesos_por_dolar": "16.9722",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-14",
+      "pesos_por_dolar": "16.9707",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-15",
+      "pesos_por_dolar": "17.1277",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-17",
+      "pesos_por_dolar": "17.1527",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-18",
+      "pesos_por_dolar": "17.1872",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-21",
+      "pesos_por_dolar": "17.2450",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-22",
+      "pesos_por_dolar": "17.2203",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-23",
+      "pesos_por_dolar": "17.3015",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-24",
+      "pesos_por_dolar": "17.5030",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-25",
+      "pesos_por_dolar": "17.6425",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-28",
+      "pesos_por_dolar": "17.7100",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-29",
+      "pesos_por_dolar": "17.8413",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-09-30",
+      "pesos_por_dolar": "18.0710",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-01",
+      "pesos_por_dolar": "18.0692",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-02",
+      "pesos_por_dolar": "18.3688",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-05",
+      "pesos_por_dolar": "18.1903",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-06",
+      "pesos_por_dolar": "18.1343",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-07",
+      "pesos_por_dolar": "17.9670",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-08",
+      "pesos_por_dolar": "17.9780",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-09",
+      "pesos_por_dolar": "18.1128",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-12",
+      "pesos_por_dolar": "18.4163",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-13",
+      "pesos_por_dolar": "18.2542",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-14",
+      "pesos_por_dolar": "18.3528",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-15",
+      "pesos_por_dolar": "18.4888",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-16",
+      "pesos_por_dolar": "18.4250",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-19",
+      "pesos_por_dolar": "18.4930",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-20",
+      "pesos_por_dolar": "18.4253",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-21",
+      "pesos_por_dolar": "18.4200",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-22",
+      "pesos_por_dolar": "18.6425",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-23",
+      "pesos_por_dolar": "18.7005",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-26",
+      "pesos_por_dolar": "18.6670",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-27",
+      "pesos_por_dolar": "18.5798",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-28",
+      "pesos_por_dolar": "18.6525",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-29",
+      "pesos_por_dolar": "18.6673",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-10-30",
+      "pesos_por_dolar": "18.8148",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-03",
+      "pesos_por_dolar": "18.7962",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-04",
+      "pesos_por_dolar": "18.7592",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-05",
+      "pesos_por_dolar": "18.6285",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-06",
+      "pesos_por_dolar": "18.7147",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-09",
+      "pesos_por_dolar": "18.6297",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-10",
+      "pesos_por_dolar": "18.5983",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-11",
+      "pesos_por_dolar": "18.6678",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-12",
+      "pesos_por_dolar": "18.6192",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-13",
+      "pesos_por_dolar": "18.6188",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-17",
+      "pesos_por_dolar": "18.5525",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-18",
+      "pesos_por_dolar": "18.4677",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-19",
+      "pesos_por_dolar": "18.6723",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-20",
+      "pesos_por_dolar": "19.0270",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-23",
+      "pesos_por_dolar": "19.0228",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-24",
+      "pesos_por_dolar": "19.1648",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-25",
+      "pesos_por_dolar": "19.3668",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-26",
+      "pesos_por_dolar": "19.7040",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-27",
+      "pesos_por_dolar": "19.7203",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-11-30",
+      "pesos_por_dolar": "19.6598",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    },
+    {
+      "fecha_dof": "2026-12-01",
+      "pesos_por_dolar": "19.7268",
+      "fuente": "Banco de México, publicado en el DOF",
+      "url": "https://dof.gob.mx/indicadores_detalle.php?cod_tipo_indicador=158&dfecha=01%2F01%2F2025&hfecha=01%2F12%2F2026"
+    }
+  ]
+}

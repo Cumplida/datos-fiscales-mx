@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Cumplida/datos-fiscales-mx/blob/main/esquemas/inpc-mensual.schema.json",
+  "title": "Índice Nacional de Precios al Consumidor (INPC), mensual",
+  "type": "object",
+  "required": [
+    "titulo",
+    "descripcion",
+    "base",
+    "fundamento",
+    "fecha_de_consulta",
+    "licencia",
+    "registros"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "descripcion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fundamento": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fecha_de_consulta": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "licencia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "registros": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "mes",
+          "valor",
+          "codigo_dof",
+          "fuente",
+          "url",
+          "fecha_de_publicacion"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "mes": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}$"
+          },
+          "valor": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "codigo_dof": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fuente": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^https://"
+          },
+          "fecha_de_publicacion": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

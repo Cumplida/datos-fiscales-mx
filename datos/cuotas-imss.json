@@ -1,0 +1,349 @@
+{
+  "titulo": "Cuotas obrero-patronales del IMSS y aportación al INFONAVIT",
+  "descripcion": "Porcentajes que pagan el patrón y el trabajador por ramo de seguro, sobre el salario base de cotización (SBC) salvo donde se indica otra base. La cuota patronal de cesantía en edad avanzada y vejez sube cada año de 2023 a 2030 según el rango del SBC. La prima del seguro de riesgos de trabajo es propia de cada empresa y se revisa cada año (LSS 74) y no se incluye; al inscribirse, la empresa paga la prima media de su clase (LSS 73): I 0.54355 %, II 1.13065 %, III 2.59840 %, IV 4.65325 %, V 7.58875 %. Las cuotas se causan por mes y se pagan a más tardar el día 17 del mes siguiente (LSS 39).",
+  "fundamento": "Ley del Seguro Social, artículos 25, 39, 73, 74, 106, 107, 147, 168 y 211; Ley del INFONAVIT, artículo 29",
+  "fecha_de_consulta": "2026-12-01",
+  "licencia": "CC BY 4.0 — cite «Cumplida, datos-fiscales-mx» y la fuente oficial",
+  "registros": [
+    {
+      "ejercicio": 2026,
+      "ramo": "Enfermedades y maternidad",
+      "concepto": "Prestaciones en especie: cuota fija por cada asegurado",
+      "base": "UMA diaria por día",
+      "patron_pct": "20.40",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 106, fracción I, y artículo Décimo Noveno transitorio (DOF 21-12-1995): 13.9 % más 0.65 puntos cada 1 de julio de 1998 a 2007; la referencia al salario mínimo se entiende hecha a la UMA (decreto de desindexación, DOF 27-01-2016, transitorio Tercero)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Enfermedades y maternidad",
+      "concepto": "Prestaciones en especie: excedente de tres UMA",
+      "base": "SBC menos 3 UMA",
+      "patron_pct": "1.10",
+      "trabajador_pct": "0.40",
+      "fundamento": "LSS 106, fracción II, y artículo Décimo Noveno transitorio (DOF 21-12-1995): 6 % y 2 % menos 0.49 y 0.16 puntos cada 1 de julio de 1998 a 2007",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Enfermedades y maternidad",
+      "concepto": "Prestaciones en dinero",
+      "base": "SBC",
+      "patron_pct": "0.70",
+      "trabajador_pct": "0.25",
+      "fundamento": "LSS 107: cuota de 1 %; 70 % al patrón, 25 % al trabajador y 5 % al Gobierno Federal",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Enfermedades y maternidad",
+      "concepto": "Gastos médicos de pensionados y sus beneficiarios",
+      "base": "SBC",
+      "patron_pct": "1.05",
+      "trabajador_pct": "0.375",
+      "fundamento": "LSS 25, segundo párrafo",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Invalidez y vida",
+      "concepto": "Cuota",
+      "base": "SBC",
+      "patron_pct": "1.75",
+      "trabajador_pct": "0.625",
+      "fundamento": "LSS 147",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Guarderías y prestaciones sociales",
+      "concepto": "Prima",
+      "base": "SBC",
+      "patron_pct": "1.00",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 211",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Retiro",
+      "concepto": "Cuota",
+      "base": "SBC",
+      "patron_pct": "2.00",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción I",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota del trabajador",
+      "base": "SBC",
+      "patron_pct": "0.00",
+      "trabajador_pct": "1.125",
+      "fundamento": "LSS 168, fracción II, inciso b)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Vivienda (INFONAVIT)",
+      "concepto": "Aportación patronal",
+      "base": "Salario del trabajador",
+      "patron_pct": "5.00",
+      "trabajador_pct": "0.00",
+      "fundamento": "Ley del INFONAVIT, artículo 29, fracción II",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIFNVT.pdf"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 1.00 SM",
+      "base": "SBC",
+      "patron_pct": "3.150",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 1.01 SM a 1.50 UMA",
+      "base": "SBC",
+      "patron_pct": "3.676",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 1.51 a 2.00 UMA",
+      "base": "SBC",
+      "patron_pct": "4.851",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 2.01 a 2.50 UMA",
+      "base": "SBC",
+      "patron_pct": "5.556",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 2.51 a 3.00 UMA",
+      "base": "SBC",
+      "patron_pct": "6.026",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 3.01 a 3.50 UMA",
+      "base": "SBC",
+      "patron_pct": "6.361",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 3.51 a 4.00 UMA",
+      "base": "SBC",
+      "patron_pct": "6.613",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2026,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 4.01 UMA en adelante",
+      "base": "SBC",
+      "patron_pct": "7.513",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Enfermedades y maternidad",
+      "concepto": "Prestaciones en especie: cuota fija por cada asegurado",
+      "base": "UMA diaria por día",
+      "patron_pct": "20.40",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 106, fracción I, y artículo Décimo Noveno transitorio (DOF 21-12-1995): 13.9 % más 0.65 puntos cada 1 de julio de 1998 a 2007; la referencia al salario mínimo se entiende hecha a la UMA (decreto de desindexación, DOF 27-01-2016, transitorio Tercero)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Enfermedades y maternidad",
+      "concepto": "Prestaciones en especie: excedente de tres UMA",
+      "base": "SBC menos 3 UMA",
+      "patron_pct": "1.10",
+      "trabajador_pct": "0.40",
+      "fundamento": "LSS 106, fracción II, y artículo Décimo Noveno transitorio (DOF 21-12-1995): 6 % y 2 % menos 0.49 y 0.16 puntos cada 1 de julio de 1998 a 2007",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Enfermedades y maternidad",
+      "concepto": "Prestaciones en dinero",
+      "base": "SBC",
+      "patron_pct": "0.70",
+      "trabajador_pct": "0.25",
+      "fundamento": "LSS 107: cuota de 1 %; 70 % al patrón, 25 % al trabajador y 5 % al Gobierno Federal",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Enfermedades y maternidad",
+      "concepto": "Gastos médicos de pensionados y sus beneficiarios",
+      "base": "SBC",
+      "patron_pct": "1.05",
+      "trabajador_pct": "0.375",
+      "fundamento": "LSS 25, segundo párrafo",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Invalidez y vida",
+      "concepto": "Cuota",
+      "base": "SBC",
+      "patron_pct": "1.75",
+      "trabajador_pct": "0.625",
+      "fundamento": "LSS 147",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Guarderías y prestaciones sociales",
+      "concepto": "Prima",
+      "base": "SBC",
+      "patron_pct": "1.00",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 211",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Retiro",
+      "concepto": "Cuota",
+      "base": "SBC",
+      "patron_pct": "2.00",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción I",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota del trabajador",
+      "base": "SBC",
+      "patron_pct": "0.00",
+      "trabajador_pct": "1.125",
+      "fundamento": "LSS 168, fracción II, inciso b)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Vivienda (INFONAVIT)",
+      "concepto": "Aportación patronal",
+      "base": "Salario del trabajador",
+      "patron_pct": "5.00",
+      "trabajador_pct": "0.00",
+      "fundamento": "Ley del INFONAVIT, artículo 29, fracción II",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIFNVT.pdf"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 1.00 SM",
+      "base": "SBC",
+      "patron_pct": "3.150",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 1.01 SM a 1.50 UMA",
+      "base": "SBC",
+      "patron_pct": "3.807",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 1.51 a 2.00 UMA",
+      "base": "SBC",
+      "patron_pct": "5.276",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 2.01 a 2.50 UMA",
+      "base": "SBC",
+      "patron_pct": "6.157",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 2.51 a 3.00 UMA",
+      "base": "SBC",
+      "patron_pct": "6.745",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 3.01 a 3.50 UMA",
+      "base": "SBC",
+      "patron_pct": "7.164",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 3.51 a 4.00 UMA",
+      "base": "SBC",
+      "patron_pct": "7.479",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    },
+    {
+      "ejercicio": 2027,
+      "ramo": "Cesantía en edad avanzada y vejez",
+      "concepto": "Cuota patronal, salario base de cotización de 4.01 UMA en adelante",
+      "base": "SBC",
+      "patron_pct": "8.603",
+      "trabajador_pct": "0.00",
+      "fundamento": "LSS 168, fracción II, inciso a), y artículo Segundo transitorio del decreto del DOF del 16 de diciembre de 2020 (tabla gradual 2023-2030, publicada como imagen en el DOF)",
+      "url": "https://dof.gob.mx/nota_to_doc.php?codnota=5607729"
+    }
+  ]
+}

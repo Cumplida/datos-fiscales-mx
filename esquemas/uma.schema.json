@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Cumplida/datos-fiscales-mx/blob/main/esquemas/uma.schema.json",
+  "title": "Unidad de Medida y Actualización (UMA)",
+  "type": "object",
+  "required": [
+    "titulo",
+    "descripcion",
+    "fundamento",
+    "fecha_de_consulta",
+    "licencia",
+    "por_publicarse",
+    "registros"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "descripcion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fundamento": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fecha_de_consulta": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "licencia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "por_publicarse": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "que",
+          "donde",
+          "cuando"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "que": {
+            "type": "string",
+            "minLength": 1
+          },
+          "donde": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cuando": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "registros": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "anio",
+          "vigente_desde",
+          "vigente_hasta",
+          "diario_mxn",
+          "mensual_mxn",
+          "anual_mxn",
+          "codigo_dof",
+          "url",
+          "fecha_de_publicacion",
+          "fuente"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "anio": {
+            "type": "integer"
+          },
+          "vigente_desde": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "vigente_hasta": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "diario_mxn": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "mensual_mxn": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "anual_mxn": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "codigo_dof": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^https://"
+          },
+          "fecha_de_publicacion": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "fuente": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

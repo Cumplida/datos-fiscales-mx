@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Cumplida/datos-fiscales-mx/blob/main/esquemas/tarifa-resico-personas-fisicas.schema.json",
+  "title": "Tabla mensual del Régimen Simplificado de Confianza (RESICO) de personas físicas",
+  "type": "object",
+  "required": [
+    "titulo",
+    "descripcion",
+    "retencion_por_personas_morales",
+    "fecha_de_consulta",
+    "licencia",
+    "registros"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "descripcion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retencion_por_personas_morales": {
+      "type": "object",
+      "required": [
+        "tasa_pct",
+        "fundamento"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tasa_pct": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^-?\\d+(\\.\\d+)?$"
+        },
+        "fundamento": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "fecha_de_consulta": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "licencia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "registros": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ejercicio",
+          "ingresos_mensuales_hasta_mxn",
+          "tasa_pct",
+          "fuente",
+          "url",
+          "fecha_de_publicacion"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "ejercicio": {
+            "type": "integer"
+          },
+          "ingresos_mensuales_hasta_mxn": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "tasa_pct": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "fuente": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^https://"
+          },
+          "fecha_de_publicacion": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Cumplida/datos-fiscales-mx/blob/main/esquemas/tarifas-isr.schema.json",
+  "title": "Tarifas del ISR de personas físicas: diaria, semanal, decenal, quincenal, mensual y anual",
+  "type": "object",
+  "required": [
+    "titulo",
+    "descripcion",
+    "fundamento",
+    "fecha_de_consulta",
+    "licencia",
+    "por_publicarse",
+    "registros"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "descripcion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fundamento": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fecha_de_consulta": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "licencia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "por_publicarse": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "que",
+          "donde",
+          "cuando"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "que": {
+            "type": "string",
+            "minLength": 1
+          },
+          "donde": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cuando": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "registros": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ejercicio",
+          "tarifa",
+          "renglon",
+          "limite_inferior_mxn",
+          "limite_superior_mxn",
+          "cuota_fija_mxn",
+          "tasa_excedente_pct",
+          "rubro",
+          "fuente",
+          "url",
+          "fecha_de_publicacion"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "ejercicio": {
+            "type": "integer"
+          },
+          "tarifa": {
+            "type": "string",
+            "minLength": 1
+          },
+          "renglon": {
+            "type": "integer"
+          },
+          "limite_inferior_mxn": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "limite_superior_mxn": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string",
+                "pattern": "^-?\\d+(\\.\\d+)?$"
+              }
+            ]
+          },
+          "cuota_fija_mxn": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "tasa_excedente_pct": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "rubro": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fuente": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^https://"
+          },
+          "fecha_de_publicacion": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

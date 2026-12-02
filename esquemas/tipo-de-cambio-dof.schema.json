@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Cumplida/datos-fiscales-mx/blob/main/esquemas/tipo-de-cambio-dof.schema.json",
+  "title": "Tipo de cambio peso-dólar publicado en el DOF",
+  "type": "object",
+  "required": [
+    "titulo",
+    "descripcion",
+    "fundamento",
+    "fuente",
+    "url",
+    "fecha_de_consulta",
+    "licencia",
+    "registros"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "descripcion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fundamento": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fuente": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^https://"
+    },
+    "fecha_de_consulta": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "licencia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "registros": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "fecha_dof",
+          "pesos_por_dolar",
+          "fuente",
+          "url"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "fecha_dof": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "pesos_por_dolar": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "fuente": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^https://"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

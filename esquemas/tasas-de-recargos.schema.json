@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Cumplida/datos-fiscales-mx/blob/main/esquemas/tasas-de-recargos.schema.json",
+  "title": "Tasas mensuales de recargos por ejercicio",
+  "type": "object",
+  "required": [
+    "titulo",
+    "descripcion",
+    "incremento_de_mora_pct",
+    "anios_tope_de_recargos",
+    "fecha_de_consulta",
+    "licencia",
+    "registros"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "descripcion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "incremento_de_mora_pct": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^-?\\d+(\\.\\d+)?$"
+    },
+    "anios_tope_de_recargos": {
+      "type": "integer"
+    },
+    "fecha_de_consulta": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "licencia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "registros": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ejercicio",
+          "tasa_mensual_prorroga_pct",
+          "tasa_mensual_mora_pct",
+          "fundamento_prorroga",
+          "fundamento_mora",
+          "fuente",
+          "url",
+          "fecha_de_publicacion"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "ejercicio": {
+            "type": "integer"
+          },
+          "tasa_mensual_prorroga_pct": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "tasa_mensual_mora_pct": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "fundamento_prorroga": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fundamento_mora": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fuente": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^https://"
+          },
+          "fecha_de_publicacion": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

@@ -1,0 +1,2157 @@
+{
+  "titulo": "Calendario fiscal 2027",
+  "descripcion": "Fechas de 2027 de las obligaciones fiscales recurrentes con fecha en ley, por régimen: pagos mensuales del día 17, DIOT, declaraciones anuales del ejercicio 2026, PTU e informativas. Cada fecha de ley que cae en día inhábil se corre al siguiente día hábil (CFF, artículo 12, sexto párrafo), contando sábados, domingos y los días de descanso del primer párrafo del artículo 12. La PTU se cuenta en días naturales (LFT, artículo 122) y no se corre.",
+  "aviso": "La RMF para 2027 aún no se publica. Su regla 2.1.6 puede declarar días inhábiles del SAT en 2027 (en 2026 lo fueron el 2 y 3 de abril y el 2 de noviembre); si uno coincide con una de estas fechas, el plazo se corre al día hábil siguiente. Por eso toda fecha calculada con el CFF 12 va marcada «sujeta a la regla 2.1.6 de 2027». Las vacaciones generales del SAT no mueven estas fechas: para declarar y pagar son días hábiles (CFF, artículo 12, segundo párrafo). No se incluyen los días adicionales por el sexto dígito del RFC: no se encontró vigente en la biblioteca la disposición que los otorgue para 2027.",
+  "fundamento_del_corrimiento": [
+    {
+      "referencia": "CFF, artículo 12",
+      "url": "https://cumplida.com/biblioteca/ley/cff/12?fecha=2027-01-01"
+    },
+    {
+      "referencia": "RMF para 2026, regla 2.1.6 (la de 2027, por publicarse)",
+      "url": "https://cumplida.com/biblioteca/ley/rmf/2.1.6?fecha=2026-12-01"
+    }
+  ],
+  "calculado_con": "dias-habiles-fiscales 0.1.0 (datos del SAT de 2022 a 2026, corte 2026-12-01)",
+  "fecha_de_consulta": "2026-12-01",
+  "licencia": "CC BY 4.0 — cite «Cumplida, datos-fiscales-mx» y la fuente oficial",
+  "pagina": "https://cumplida.github.io/datos-fiscales-mx/calendario.html",
+  "regimenes": [
+    {
+      "id": "personas-morales",
+      "nombre": "Personas morales del régimen general",
+      "descripcion": "Título II de la LISR: pagos provisionales, IVA, anual, informativas y PTU."
+    },
+    {
+      "id": "personas-fisicas",
+      "nombre": "Personas físicas con actividad empresarial, profesional o arrendamiento",
+      "descripcion": "Título IV, Capítulo II, Sección I, y Capítulo III de la LISR."
+    },
+    {
+      "id": "resico",
+      "nombre": "RESICO de personas físicas",
+      "descripcion": "Título IV, Capítulo II, Sección IV de la LISR (artículos 113-E a 113-J)."
+    },
+    {
+      "id": "patrones",
+      "nombre": "Patrones (retenciones de salarios y PTU)",
+      "descripcion": "Quien paga sueldos: entero mensual de retenciones y reparto de utilidades."
+    }
+  ],
+  "calendarios_ics": [
+    {
+      "id": "general",
+      "nombre": "Calendario fiscal 2027 · Cumplida",
+      "archivo": "calendario/general.ics",
+      "eventos": 18
+    },
+    {
+      "id": "personas-morales",
+      "nombre": "Calendario fiscal 2027 · Personas morales del régimen general · Cumplida",
+      "archivo": "calendario/personas-morales.ics",
+      "eventos": 33
+    },
+    {
+      "id": "personas-fisicas",
+      "nombre": "Calendario fiscal 2027 · Personas físicas con actividad empresarial, profesional o arrendamiento · Cumplida",
+      "archivo": "calendario/personas-fisicas.ics",
+      "eventos": 26
+    },
+    {
+      "id": "resico",
+      "nombre": "Calendario fiscal 2027 · RESICO de personas físicas · Cumplida",
+      "archivo": "calendario/resico.ics",
+      "eventos": 25
+    },
+    {
+      "id": "patrones",
+      "nombre": "Calendario fiscal 2027 · Patrones (retenciones de salarios y PTU) · Cumplida",
+      "archivo": "calendario/patrones.ics",
+      "eventos": 14
+    }
+  ],
+  "registros": [
+    {
+      "id": "2027-01-diot",
+      "fecha": "2027-01-18",
+      "fecha_de_ley": "2027-01-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-01-17: Domingo",
+      "obligacion": "Declaración Informativa de Operaciones con Terceros (DIOT)",
+      "periodo": "diciembre de 2026",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales",
+        "personas-fisicas",
+        "resico"
+      ],
+      "plazo_en_ley": "La ley fija el día 17 del mes inmediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior; para 2027 depende de la RMF para 2027, que no se ha publicado.",
+      "fundamento": [
+        {
+          "referencia": "LIVA, artículo 32, fracción VIII",
+          "url": "https://cumplida.com/biblioteca/ley/liva/32?fecha=2027-01-01"
+        },
+        {
+          "referencia": "RMF para 2026, regla 4.5.1",
+          "url": "https://cumplida.com/biblioteca/ley/rmf/4.5.1?fecha=2026-12-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)",
+        "regla 4.5.1 de la RMF para 2027 (plazo de la DIOT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-01-pf",
+      "fecha": "2027-01-18",
+      "fecha_de_ley": "2027-01-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-01-17: Domingo",
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "diciembre de 2026",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior. El arrendamiento puede pagarse por trimestre si la LISR lo permite (artículo 116).",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 106",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/106?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LISR, artículo 116",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/116?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-01-pm",
+      "fecha": "2027-01-18",
+      "fecha_de_ley": "2027-01-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-01-17: Domingo",
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "diciembre de 2026",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior al que corresponda el pago.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 14",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/14?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-01-resico",
+      "fecha": "2027-01-18",
+      "fecha_de_ley": "2027-01-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-01-17: Domingo",
+      "obligacion": "Pago mensual de ISR (RESICO) y pago mensual de IVA",
+      "periodo": "diciembre de 2026",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-E",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-E?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-01-retenciones",
+      "fecha": "2027-01-18",
+      "fecha_de_ley": "2027-01-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-01-17: Domingo",
+      "obligacion": "Entero de retenciones de ISR por salarios",
+      "periodo": "diciembre de 2026",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "patrones"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 de cada mes, las retenciones del mes anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 96",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/96?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-informativa-fideicomisos",
+      "fecha": "2027-02-15",
+      "fecha_de_ley": "2027-02-15",
+      "dia_de_la_semana": "lunes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Informativa de operaciones a través de fideicomisos empresariales (2026)",
+      "periodo": "ejercicio 2026",
+      "frecuencia": "anual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 15 de febrero de cada año, las operaciones del año de calendario anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 76, fracción XIII",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/76?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-informativa-prestamos-extranjero",
+      "fecha": "2027-02-15",
+      "fecha_de_ley": "2027-02-15",
+      "dia_de_la_semana": "lunes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Informativa de préstamos y financiamientos del extranjero (2026)",
+      "periodo": "ejercicio 2026",
+      "frecuencia": "anual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 15 de febrero de cada año: saldos al 31 de diciembre anterior de préstamos otorgados o garantizados por residentes en el extranjero, entre otra información.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 76, fracción VI",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/76?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-02-diot",
+      "fecha": "2027-02-17",
+      "fecha_de_ley": "2027-02-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Declaración Informativa de Operaciones con Terceros (DIOT)",
+      "periodo": "enero de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales",
+        "personas-fisicas",
+        "resico"
+      ],
+      "plazo_en_ley": "La ley fija el día 17 del mes inmediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior; para 2027 depende de la RMF para 2027, que no se ha publicado.",
+      "fundamento": [
+        {
+          "referencia": "LIVA, artículo 32, fracción VIII",
+          "url": "https://cumplida.com/biblioteca/ley/liva/32?fecha=2027-01-01"
+        },
+        {
+          "referencia": "RMF para 2026, regla 4.5.1",
+          "url": "https://cumplida.com/biblioteca/ley/rmf/4.5.1?fecha=2026-12-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)",
+        "regla 4.5.1 de la RMF para 2027 (plazo de la DIOT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-02-pf",
+      "fecha": "2027-02-17",
+      "fecha_de_ley": "2027-02-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "enero de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior. El arrendamiento puede pagarse por trimestre si la LISR lo permite (artículo 116).",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 106",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/106?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LISR, artículo 116",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/116?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-02-pm",
+      "fecha": "2027-02-17",
+      "fecha_de_ley": "2027-02-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "enero de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior al que corresponda el pago.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 14",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/14?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-02-resico",
+      "fecha": "2027-02-17",
+      "fecha_de_ley": "2027-02-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago mensual de ISR (RESICO) y pago mensual de IVA",
+      "periodo": "enero de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-E",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-E?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-02-retenciones",
+      "fecha": "2027-02-17",
+      "fecha_de_ley": "2027-02-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Entero de retenciones de ISR por salarios",
+      "periodo": "enero de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "patrones"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 de cada mes, las retenciones del mes anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 96",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/96?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-03-diot",
+      "fecha": "2027-03-17",
+      "fecha_de_ley": "2027-03-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Declaración Informativa de Operaciones con Terceros (DIOT)",
+      "periodo": "febrero de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales",
+        "personas-fisicas",
+        "resico"
+      ],
+      "plazo_en_ley": "La ley fija el día 17 del mes inmediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior; para 2027 depende de la RMF para 2027, que no se ha publicado.",
+      "fundamento": [
+        {
+          "referencia": "LIVA, artículo 32, fracción VIII",
+          "url": "https://cumplida.com/biblioteca/ley/liva/32?fecha=2027-01-01"
+        },
+        {
+          "referencia": "RMF para 2026, regla 4.5.1",
+          "url": "https://cumplida.com/biblioteca/ley/rmf/4.5.1?fecha=2026-12-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)",
+        "regla 4.5.1 de la RMF para 2027 (plazo de la DIOT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-03-pf",
+      "fecha": "2027-03-17",
+      "fecha_de_ley": "2027-03-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "febrero de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior. El arrendamiento puede pagarse por trimestre si la LISR lo permite (artículo 116).",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 106",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/106?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LISR, artículo 116",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/116?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-03-pm",
+      "fecha": "2027-03-17",
+      "fecha_de_ley": "2027-03-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "febrero de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior al que corresponda el pago.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 14",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/14?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-03-resico",
+      "fecha": "2027-03-17",
+      "fecha_de_ley": "2027-03-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago mensual de ISR (RESICO) y pago mensual de IVA",
+      "periodo": "febrero de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-E",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-E?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-03-retenciones",
+      "fecha": "2027-03-17",
+      "fecha_de_ley": "2027-03-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Entero de retenciones de ISR por salarios",
+      "periodo": "febrero de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "patrones"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 de cada mes, las retenciones del mes anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 96",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/96?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-anual-pm",
+      "fecha": "2027-03-31",
+      "fecha_de_ley": "2027-03-31",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Declaración anual de personas morales (ejercicio 2026)",
+      "periodo": "ejercicio 2026",
+      "frecuencia": "anual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "Dentro de los tres meses siguientes a la fecha en que termine el ejercicio.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 76, fracción V",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/76?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-issif",
+      "fecha": "2027-03-31",
+      "fecha_de_ley": "2027-03-31",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Información sobre la situación fiscal (ISSIF), con la declaración anual",
+      "periodo": "ejercicio 2026",
+      "frecuencia": "anual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "Como parte de la declaración del ejercicio, para los contribuyentes que señala el artículo.",
+      "fundamento": [
+        {
+          "referencia": "CFF, artículo 32-H",
+          "url": "https://cumplida.com/biblioteca/ley/cff/32-H?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-04-diot",
+      "fecha": "2027-04-19",
+      "fecha_de_ley": "2027-04-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-04-17: Sábado; 2027-04-18: Domingo",
+      "obligacion": "Declaración Informativa de Operaciones con Terceros (DIOT)",
+      "periodo": "marzo de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales",
+        "personas-fisicas",
+        "resico"
+      ],
+      "plazo_en_ley": "La ley fija el día 17 del mes inmediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior; para 2027 depende de la RMF para 2027, que no se ha publicado.",
+      "fundamento": [
+        {
+          "referencia": "LIVA, artículo 32, fracción VIII",
+          "url": "https://cumplida.com/biblioteca/ley/liva/32?fecha=2027-01-01"
+        },
+        {
+          "referencia": "RMF para 2026, regla 4.5.1",
+          "url": "https://cumplida.com/biblioteca/ley/rmf/4.5.1?fecha=2026-12-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)",
+        "regla 4.5.1 de la RMF para 2027 (plazo de la DIOT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-04-pf",
+      "fecha": "2027-04-19",
+      "fecha_de_ley": "2027-04-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-04-17: Sábado; 2027-04-18: Domingo",
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "marzo de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior. El arrendamiento puede pagarse por trimestre si la LISR lo permite (artículo 116).",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 106",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/106?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LISR, artículo 116",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/116?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-04-pm",
+      "fecha": "2027-04-19",
+      "fecha_de_ley": "2027-04-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-04-17: Sábado; 2027-04-18: Domingo",
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "marzo de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior al que corresponda el pago.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 14",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/14?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-04-resico",
+      "fecha": "2027-04-19",
+      "fecha_de_ley": "2027-04-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-04-17: Sábado; 2027-04-18: Domingo",
+      "obligacion": "Pago mensual de ISR (RESICO) y pago mensual de IVA",
+      "periodo": "marzo de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-E",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-E?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-04-retenciones",
+      "fecha": "2027-04-19",
+      "fecha_de_ley": "2027-04-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-04-17: Sábado; 2027-04-18: Domingo",
+      "obligacion": "Entero de retenciones de ISR por salarios",
+      "periodo": "marzo de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "patrones"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 de cada mes, las retenciones del mes anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 96",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/96?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-anual-pf",
+      "fecha": "2027-04-30",
+      "fecha_de_ley": "2027-04-30",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Declaración anual de personas físicas (ejercicio 2026)",
+      "periodo": "ejercicio 2026",
+      "frecuencia": "anual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "En el mes de abril del año siguiente.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 150",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/150?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-anual-resico",
+      "fecha": "2027-04-30",
+      "fecha_de_ley": "2027-04-30",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Declaración anual del RESICO de personas físicas (ejercicio 2026)",
+      "periodo": "ejercicio 2026",
+      "frecuencia": "anual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "En el mes de abril del año siguiente al que corresponda la declaración.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-F",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-F?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-05-diot",
+      "fecha": "2027-05-17",
+      "fecha_de_ley": "2027-05-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Declaración Informativa de Operaciones con Terceros (DIOT)",
+      "periodo": "abril de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales",
+        "personas-fisicas",
+        "resico"
+      ],
+      "plazo_en_ley": "La ley fija el día 17 del mes inmediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior; para 2027 depende de la RMF para 2027, que no se ha publicado.",
+      "fundamento": [
+        {
+          "referencia": "LIVA, artículo 32, fracción VIII",
+          "url": "https://cumplida.com/biblioteca/ley/liva/32?fecha=2027-01-01"
+        },
+        {
+          "referencia": "RMF para 2026, regla 4.5.1",
+          "url": "https://cumplida.com/biblioteca/ley/rmf/4.5.1?fecha=2026-12-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)",
+        "regla 4.5.1 de la RMF para 2027 (plazo de la DIOT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-05-pf",
+      "fecha": "2027-05-17",
+      "fecha_de_ley": "2027-05-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "abril de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior. El arrendamiento puede pagarse por trimestre si la LISR lo permite (artículo 116).",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 106",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/106?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LISR, artículo 116",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/116?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-05-pm",
+      "fecha": "2027-05-17",
+      "fecha_de_ley": "2027-05-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "abril de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior al que corresponda el pago.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 14",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/14?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-05-resico",
+      "fecha": "2027-05-17",
+      "fecha_de_ley": "2027-05-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago mensual de ISR (RESICO) y pago mensual de IVA",
+      "periodo": "abril de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-E",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-E?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-05-retenciones",
+      "fecha": "2027-05-17",
+      "fecha_de_ley": "2027-05-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Entero de retenciones de ISR por salarios",
+      "periodo": "abril de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "patrones"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 de cada mes, las retenciones del mes anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 96",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/96?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-archivo-local",
+      "fecha": "2027-05-17",
+      "fecha_de_ley": "2027-05-15",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-05-15: Sábado; 2027-05-16: Domingo",
+      "obligacion": "Declaración informativa local de partes relacionadas (ejercicio 2026)",
+      "periodo": "ejercicio 2026",
+      "frecuencia": "anual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el 15 de mayo del año inmediato posterior al ejercicio.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 76-A, fracción II",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/76-A?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-dictamen-fiscal",
+      "fecha": "2027-05-17",
+      "fecha_de_ley": "2027-05-15",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-05-15: Sábado; 2027-05-16: Domingo",
+      "obligacion": "Dictamen fiscal por contador público inscrito (ejercicio 2026)",
+      "periodo": "ejercicio 2026",
+      "frecuencia": "anual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el 15 de mayo del año inmediato posterior a la terminación del ejercicio.",
+      "fundamento": [
+        {
+          "referencia": "CFF, artículo 32-A",
+          "url": "https://cumplida.com/biblioteca/ley/cff/32-A?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-partes-relacionadas",
+      "fecha": "2027-05-17",
+      "fecha_de_ley": "2027-05-15",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-05-15: Sábado; 2027-05-16: Domingo",
+      "obligacion": "Informativa de operaciones con partes relacionadas (ejercicio 2026)",
+      "periodo": "ejercicio 2026",
+      "frecuencia": "anual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el 15 de mayo del año inmediato posterior a la terminación del ejercicio.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 76, fracción X",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/76?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-ptu-personas-morales",
+      "fecha": "2027-05-30",
+      "fecha_de_ley": "2027-05-30",
+      "dia_de_la_semana": "domingo",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago de la PTU: patrones personas morales (ejercicio 2026)",
+      "periodo": "ejercicio 2026",
+      "frecuencia": "anual",
+      "regimenes": [
+        "patrones",
+        "personas-morales"
+      ],
+      "plazo_en_ley": "Dentro de los sesenta días siguientes a la fecha en que deba pagarse el impuesto anual (31 de marzo de 2027). El día sesenta cae en domingo: la Ley Federal del Trabajo no prevé correrlo al día hábil siguiente, así que conviene pagar antes.",
+      "fundamento": [
+        {
+          "referencia": "LFT, artículo 122",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=4847293&fecha=02/07/1976"
+        },
+        {
+          "referencia": "LISR, artículo 76, fracción V",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/76?fecha=2027-01-01"
+        }
+      ],
+      "computo": "dias_naturales_lft_122",
+      "sujeta_a": []
+    },
+    {
+      "id": "2027-06-diot",
+      "fecha": "2027-06-17",
+      "fecha_de_ley": "2027-06-17",
+      "dia_de_la_semana": "jueves",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Declaración Informativa de Operaciones con Terceros (DIOT)",
+      "periodo": "mayo de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales",
+        "personas-fisicas",
+        "resico"
+      ],
+      "plazo_en_ley": "La ley fija el día 17 del mes inmediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior; para 2027 depende de la RMF para 2027, que no se ha publicado.",
+      "fundamento": [
+        {
+          "referencia": "LIVA, artículo 32, fracción VIII",
+          "url": "https://cumplida.com/biblioteca/ley/liva/32?fecha=2027-01-01"
+        },
+        {
+          "referencia": "RMF para 2026, regla 4.5.1",
+          "url": "https://cumplida.com/biblioteca/ley/rmf/4.5.1?fecha=2026-12-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)",
+        "regla 4.5.1 de la RMF para 2027 (plazo de la DIOT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-06-pf",
+      "fecha": "2027-06-17",
+      "fecha_de_ley": "2027-06-17",
+      "dia_de_la_semana": "jueves",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "mayo de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior. El arrendamiento puede pagarse por trimestre si la LISR lo permite (artículo 116).",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 106",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/106?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LISR, artículo 116",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/116?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-06-pm",
+      "fecha": "2027-06-17",
+      "fecha_de_ley": "2027-06-17",
+      "dia_de_la_semana": "jueves",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "mayo de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior al que corresponda el pago.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 14",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/14?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-06-resico",
+      "fecha": "2027-06-17",
+      "fecha_de_ley": "2027-06-17",
+      "dia_de_la_semana": "jueves",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago mensual de ISR (RESICO) y pago mensual de IVA",
+      "periodo": "mayo de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-E",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-E?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-06-retenciones",
+      "fecha": "2027-06-17",
+      "fecha_de_ley": "2027-06-17",
+      "dia_de_la_semana": "jueves",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Entero de retenciones de ISR por salarios",
+      "periodo": "mayo de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "patrones"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 de cada mes, las retenciones del mes anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 96",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/96?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-ptu-personas-fisicas",
+      "fecha": "2027-06-29",
+      "fecha_de_ley": "2027-06-29",
+      "dia_de_la_semana": "martes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago de la PTU: patrones personas físicas (ejercicio 2026)",
+      "periodo": "ejercicio 2026",
+      "frecuencia": "anual",
+      "regimenes": [
+        "patrones",
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "Dentro de los sesenta días siguientes a la fecha en que deba pagarse el impuesto anual (30 de abril de 2027).",
+      "fundamento": [
+        {
+          "referencia": "LFT, artículo 122",
+          "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=4847293&fecha=02/07/1976"
+        },
+        {
+          "referencia": "LISR, artículo 150",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/150?fecha=2027-01-01"
+        }
+      ],
+      "computo": "dias_naturales_lft_122",
+      "sujeta_a": []
+    },
+    {
+      "id": "2027-07-diot",
+      "fecha": "2027-07-19",
+      "fecha_de_ley": "2027-07-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-07-17: Sábado; 2027-07-18: Domingo",
+      "obligacion": "Declaración Informativa de Operaciones con Terceros (DIOT)",
+      "periodo": "junio de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales",
+        "personas-fisicas",
+        "resico"
+      ],
+      "plazo_en_ley": "La ley fija el día 17 del mes inmediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior; para 2027 depende de la RMF para 2027, que no se ha publicado.",
+      "fundamento": [
+        {
+          "referencia": "LIVA, artículo 32, fracción VIII",
+          "url": "https://cumplida.com/biblioteca/ley/liva/32?fecha=2027-01-01"
+        },
+        {
+          "referencia": "RMF para 2026, regla 4.5.1",
+          "url": "https://cumplida.com/biblioteca/ley/rmf/4.5.1?fecha=2026-12-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)",
+        "regla 4.5.1 de la RMF para 2027 (plazo de la DIOT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-07-pf",
+      "fecha": "2027-07-19",
+      "fecha_de_ley": "2027-07-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-07-17: Sábado; 2027-07-18: Domingo",
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "junio de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior. El arrendamiento puede pagarse por trimestre si la LISR lo permite (artículo 116).",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 106",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/106?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LISR, artículo 116",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/116?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-07-pm",
+      "fecha": "2027-07-19",
+      "fecha_de_ley": "2027-07-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-07-17: Sábado; 2027-07-18: Domingo",
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "junio de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior al que corresponda el pago.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 14",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/14?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-07-resico",
+      "fecha": "2027-07-19",
+      "fecha_de_ley": "2027-07-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-07-17: Sábado; 2027-07-18: Domingo",
+      "obligacion": "Pago mensual de ISR (RESICO) y pago mensual de IVA",
+      "periodo": "junio de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-E",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-E?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-07-retenciones",
+      "fecha": "2027-07-19",
+      "fecha_de_ley": "2027-07-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-07-17: Sábado; 2027-07-18: Domingo",
+      "obligacion": "Entero de retenciones de ISR por salarios",
+      "periodo": "junio de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "patrones"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 de cada mes, las retenciones del mes anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 96",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/96?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-08-diot",
+      "fecha": "2027-08-17",
+      "fecha_de_ley": "2027-08-17",
+      "dia_de_la_semana": "martes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Declaración Informativa de Operaciones con Terceros (DIOT)",
+      "periodo": "julio de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales",
+        "personas-fisicas",
+        "resico"
+      ],
+      "plazo_en_ley": "La ley fija el día 17 del mes inmediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior; para 2027 depende de la RMF para 2027, que no se ha publicado.",
+      "fundamento": [
+        {
+          "referencia": "LIVA, artículo 32, fracción VIII",
+          "url": "https://cumplida.com/biblioteca/ley/liva/32?fecha=2027-01-01"
+        },
+        {
+          "referencia": "RMF para 2026, regla 4.5.1",
+          "url": "https://cumplida.com/biblioteca/ley/rmf/4.5.1?fecha=2026-12-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)",
+        "regla 4.5.1 de la RMF para 2027 (plazo de la DIOT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-08-pf",
+      "fecha": "2027-08-17",
+      "fecha_de_ley": "2027-08-17",
+      "dia_de_la_semana": "martes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "julio de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior. El arrendamiento puede pagarse por trimestre si la LISR lo permite (artículo 116).",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 106",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/106?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LISR, artículo 116",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/116?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-08-pm",
+      "fecha": "2027-08-17",
+      "fecha_de_ley": "2027-08-17",
+      "dia_de_la_semana": "martes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "julio de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior al que corresponda el pago.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 14",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/14?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-08-resico",
+      "fecha": "2027-08-17",
+      "fecha_de_ley": "2027-08-17",
+      "dia_de_la_semana": "martes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago mensual de ISR (RESICO) y pago mensual de IVA",
+      "periodo": "julio de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-E",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-E?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-08-retenciones",
+      "fecha": "2027-08-17",
+      "fecha_de_ley": "2027-08-17",
+      "dia_de_la_semana": "martes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Entero de retenciones de ISR por salarios",
+      "periodo": "julio de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "patrones"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 de cada mes, las retenciones del mes anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 96",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/96?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-09-diot",
+      "fecha": "2027-09-17",
+      "fecha_de_ley": "2027-09-17",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Declaración Informativa de Operaciones con Terceros (DIOT)",
+      "periodo": "agosto de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales",
+        "personas-fisicas",
+        "resico"
+      ],
+      "plazo_en_ley": "La ley fija el día 17 del mes inmediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior; para 2027 depende de la RMF para 2027, que no se ha publicado.",
+      "fundamento": [
+        {
+          "referencia": "LIVA, artículo 32, fracción VIII",
+          "url": "https://cumplida.com/biblioteca/ley/liva/32?fecha=2027-01-01"
+        },
+        {
+          "referencia": "RMF para 2026, regla 4.5.1",
+          "url": "https://cumplida.com/biblioteca/ley/rmf/4.5.1?fecha=2026-12-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)",
+        "regla 4.5.1 de la RMF para 2027 (plazo de la DIOT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-09-pf",
+      "fecha": "2027-09-17",
+      "fecha_de_ley": "2027-09-17",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "agosto de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior. El arrendamiento puede pagarse por trimestre si la LISR lo permite (artículo 116).",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 106",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/106?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LISR, artículo 116",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/116?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-09-pm",
+      "fecha": "2027-09-17",
+      "fecha_de_ley": "2027-09-17",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "agosto de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior al que corresponda el pago.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 14",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/14?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-09-resico",
+      "fecha": "2027-09-17",
+      "fecha_de_ley": "2027-09-17",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago mensual de ISR (RESICO) y pago mensual de IVA",
+      "periodo": "agosto de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-E",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-E?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-09-retenciones",
+      "fecha": "2027-09-17",
+      "fecha_de_ley": "2027-09-17",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Entero de retenciones de ISR por salarios",
+      "periodo": "agosto de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "patrones"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 de cada mes, las retenciones del mes anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 96",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/96?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-10-diot",
+      "fecha": "2027-10-18",
+      "fecha_de_ley": "2027-10-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-10-17: Domingo",
+      "obligacion": "Declaración Informativa de Operaciones con Terceros (DIOT)",
+      "periodo": "septiembre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales",
+        "personas-fisicas",
+        "resico"
+      ],
+      "plazo_en_ley": "La ley fija el día 17 del mes inmediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior; para 2027 depende de la RMF para 2027, que no se ha publicado.",
+      "fundamento": [
+        {
+          "referencia": "LIVA, artículo 32, fracción VIII",
+          "url": "https://cumplida.com/biblioteca/ley/liva/32?fecha=2027-01-01"
+        },
+        {
+          "referencia": "RMF para 2026, regla 4.5.1",
+          "url": "https://cumplida.com/biblioteca/ley/rmf/4.5.1?fecha=2026-12-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)",
+        "regla 4.5.1 de la RMF para 2027 (plazo de la DIOT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-10-pf",
+      "fecha": "2027-10-18",
+      "fecha_de_ley": "2027-10-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-10-17: Domingo",
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "septiembre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior. El arrendamiento puede pagarse por trimestre si la LISR lo permite (artículo 116).",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 106",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/106?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LISR, artículo 116",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/116?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-10-pm",
+      "fecha": "2027-10-18",
+      "fecha_de_ley": "2027-10-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-10-17: Domingo",
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "septiembre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior al que corresponda el pago.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 14",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/14?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-10-resico",
+      "fecha": "2027-10-18",
+      "fecha_de_ley": "2027-10-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-10-17: Domingo",
+      "obligacion": "Pago mensual de ISR (RESICO) y pago mensual de IVA",
+      "periodo": "septiembre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-E",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-E?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-10-retenciones",
+      "fecha": "2027-10-18",
+      "fecha_de_ley": "2027-10-17",
+      "dia_de_la_semana": "lunes",
+      "corrida": true,
+      "motivo_del_corrimiento": "2027-10-17: Domingo",
+      "obligacion": "Entero de retenciones de ISR por salarios",
+      "periodo": "septiembre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "patrones"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 de cada mes, las retenciones del mes anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 96",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/96?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-11-diot",
+      "fecha": "2027-11-17",
+      "fecha_de_ley": "2027-11-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Declaración Informativa de Operaciones con Terceros (DIOT)",
+      "periodo": "octubre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales",
+        "personas-fisicas",
+        "resico"
+      ],
+      "plazo_en_ley": "La ley fija el día 17 del mes inmediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior; para 2027 depende de la RMF para 2027, que no se ha publicado.",
+      "fundamento": [
+        {
+          "referencia": "LIVA, artículo 32, fracción VIII",
+          "url": "https://cumplida.com/biblioteca/ley/liva/32?fecha=2027-01-01"
+        },
+        {
+          "referencia": "RMF para 2026, regla 4.5.1",
+          "url": "https://cumplida.com/biblioteca/ley/rmf/4.5.1?fecha=2026-12-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)",
+        "regla 4.5.1 de la RMF para 2027 (plazo de la DIOT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-11-pf",
+      "fecha": "2027-11-17",
+      "fecha_de_ley": "2027-11-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "octubre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior. El arrendamiento puede pagarse por trimestre si la LISR lo permite (artículo 116).",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 106",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/106?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LISR, artículo 116",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/116?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-11-pm",
+      "fecha": "2027-11-17",
+      "fecha_de_ley": "2027-11-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "octubre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior al que corresponda el pago.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 14",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/14?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-11-resico",
+      "fecha": "2027-11-17",
+      "fecha_de_ley": "2027-11-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago mensual de ISR (RESICO) y pago mensual de IVA",
+      "periodo": "octubre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-E",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-E?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-11-retenciones",
+      "fecha": "2027-11-17",
+      "fecha_de_ley": "2027-11-17",
+      "dia_de_la_semana": "miércoles",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Entero de retenciones de ISR por salarios",
+      "periodo": "octubre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "patrones"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 de cada mes, las retenciones del mes anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 96",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/96?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-12-diot",
+      "fecha": "2027-12-17",
+      "fecha_de_ley": "2027-12-17",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Declaración Informativa de Operaciones con Terceros (DIOT)",
+      "periodo": "noviembre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales",
+        "personas-fisicas",
+        "resico"
+      ],
+      "plazo_en_ley": "La ley fija el día 17 del mes inmediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior; para 2027 depende de la RMF para 2027, que no se ha publicado.",
+      "fundamento": [
+        {
+          "referencia": "LIVA, artículo 32, fracción VIII",
+          "url": "https://cumplida.com/biblioteca/ley/liva/32?fecha=2027-01-01"
+        },
+        {
+          "referencia": "RMF para 2026, regla 4.5.1",
+          "url": "https://cumplida.com/biblioteca/ley/rmf/4.5.1?fecha=2026-12-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)",
+        "regla 4.5.1 de la RMF para 2027 (plazo de la DIOT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-12-pf",
+      "fecha": "2027-12-17",
+      "fecha_de_ley": "2027-12-17",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "noviembre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-fisicas"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior. El arrendamiento puede pagarse por trimestre si la LISR lo permite (artículo 116).",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 106",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/106?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LISR, artículo 116",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/116?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-12-pm",
+      "fecha": "2027-12-17",
+      "fecha_de_ley": "2027-12-17",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago provisional de ISR y pago mensual de IVA",
+      "periodo": "noviembre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior al que corresponda el pago.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 14",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/14?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-12-resico",
+      "fecha": "2027-12-17",
+      "fecha_de_ley": "2027-12-17",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Pago mensual de ISR (RESICO) y pago mensual de IVA",
+      "periodo": "noviembre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "resico"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 del mes inmediato posterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 113-E",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/113-E?fecha=2027-01-01"
+        },
+        {
+          "referencia": "LIVA, artículo 5-D",
+          "url": "https://cumplida.com/biblioteca/ley/liva/5-D?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-12-retenciones",
+      "fecha": "2027-12-17",
+      "fecha_de_ley": "2027-12-17",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Entero de retenciones de ISR por salarios",
+      "periodo": "noviembre de 2027",
+      "frecuencia": "mensual",
+      "regimenes": [
+        "patrones"
+      ],
+      "plazo_en_ley": "A más tardar el día 17 de cada mes, las retenciones del mes anterior.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 96",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/96?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    },
+    {
+      "id": "2027-archivo-maestro-y-pais-por-pais",
+      "fecha": "2027-12-31",
+      "fecha_de_ley": "2027-12-31",
+      "dia_de_la_semana": "viernes",
+      "corrida": false,
+      "motivo_del_corrimiento": null,
+      "obligacion": "Declaraciones informativas maestra y país por país de partes relacionadas (ejercicio 2026)",
+      "periodo": "ejercicio 2026",
+      "frecuencia": "anual",
+      "regimenes": [
+        "personas-morales"
+      ],
+      "plazo_en_ley": "A más tardar el 31 de diciembre del año inmediato posterior al ejercicio.",
+      "fundamento": [
+        {
+          "referencia": "LISR, artículo 76-A, fracciones I y III",
+          "url": "https://cumplida.com/biblioteca/ley/lisr/76-A?fecha=2027-01-01"
+        }
+      ],
+      "computo": "fecha_determinada_cff_12",
+      "sujeta_a": [
+        "regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT; por publicarse)"
+      ]
+    }
+  ]
+}

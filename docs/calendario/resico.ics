@@ -1,0 +1,619 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cumplida//datos-fiscales-mx//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calendario fiscal 2027 · RESICO de personas físicas · Cumpl
+ ida
+X-WR-TIMEZONE:America/Mexico_City
+X-WR-CALDESC:Obligaciones fiscales de 2027 con su fundamento. Fuente: githu
+ b.com/Cumplida/datos-fiscales-mx
+REFRESH-INTERVAL;VALUE=DURATION:P1W
+X-PUBLISHED-TTL:P1W
+BEGIN:VEVENT
+UID:2027-01-diot-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Declaración Informativa de Operaciones con Terceros (DIOT) — dic
+ iembre de 2026
+DESCRIPTION:Periodo: diciembre de 2026.\nLa ley fija el día 17 del mes inm
+ ediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 
+ 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior\;
+  para 2027 depende de la RMF para 2027\, que no se ha publicado.\nFundamen
+ to: LIVA\, artículo 32\, fracción VIII\; RMF para 2026\, regla 4.5.1.\nF
+ echa de ley: 2027-01-17\; se corre al día hábil siguiente (CFF\, artícu
+ lo 12) porque 2027-01-17: Domingo.\nSujeta a: regla 2.1.6 de la RMF para 2
+ 027 (días inhábiles del SAT\; por publicarse)\; regla 4.5.1 de la RMF pa
+ ra 2027 (plazo de la DIOT\; por publicarse).\nCalendario de Cumplida (cump
+ lida.com) con datos abiertos: github.com/Cumplida/datos-fiscales-mx. Mater
+ ial de consulta\; no constituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración Informativa de Operaciones con Terceros (DIOT) —
+  diciembre de 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Pago mensual de ISR (RESICO) y pago mensual de IVA — diciembre de
+  2026
+DESCRIPTION:Periodo: diciembre de 2026.\nA más tardar el día 17 del mes i
+ nmediato posterior.\nFundamento: LISR\, artículo 113-E\; LIVA\, artículo
+  5-D.\nFecha de ley: 2027-01-17\; se corre al día hábil siguiente (CFF\,
+  artículo 12) porque 2027-01-17: Domingo.\nSujeta a: regla 2.1.6 de la RM
+ F para 2027 (días inhábiles del SAT\; por publicarse).\nCalendario de Cu
+ mplida (cumplida.com) con datos abiertos: github.com/Cumplida/datos-fiscal
+ es-mx. Material de consulta\; no constituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago mensual de ISR (RESICO) y pago mensual de IVA — diciembr
+ e de 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-diot-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Declaración Informativa de Operaciones con Terceros (DIOT) — ene
+ ro de 2027
+DESCRIPTION:Periodo: enero de 2027.\nLa ley fija el día 17 del mes inmedia
+ to posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.
+ 1 de la RMF permitió presentarla durante el mes inmediato posterior\; par
+ a 2027 depende de la RMF para 2027\, que no se ha publicado.\nFundamento: 
+ LIVA\, artículo 32\, fracción VIII\; RMF para 2026\, regla 4.5.1.\nSujet
+ a a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por publi
+ carse)\; regla 4.5.1 de la RMF para 2027 (plazo de la DIOT\; por publicars
+ e).\nCalendario de Cumplida (cumplida.com) con datos abiertos: github.com/
+ Cumplida/datos-fiscales-mx. Material de consulta\; no constituye asesoría
+  fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración Informativa de Operaciones con Terceros (DIOT) —
+  enero de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Pago mensual de ISR (RESICO) y pago mensual de IVA — enero de 202
+ 7
+DESCRIPTION:Periodo: enero de 2027.\nA más tardar el día 17 del mes inmed
+ iato posterior.\nFundamento: LISR\, artículo 113-E\; LIVA\, artículo 5-D
+ .\nSujeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; p
+ or publicarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos:
+  github.com/Cumplida/datos-fiscales-mx. Material de consulta\; no constitu
+ ye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago mensual de ISR (RESICO) y pago mensual de IVA — enero de
+  2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-diot-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Declaración Informativa de Operaciones con Terceros (DIOT) — feb
+ rero de 2027
+DESCRIPTION:Periodo: febrero de 2027.\nLa ley fija el día 17 del mes inmed
+ iato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.
+ 5.1 de la RMF permitió presentarla durante el mes inmediato posterior\; p
+ ara 2027 depende de la RMF para 2027\, que no se ha publicado.\nFundamento
+ : LIVA\, artículo 32\, fracción VIII\; RMF para 2026\, regla 4.5.1.\nSuj
+ eta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por pub
+ licarse)\; regla 4.5.1 de la RMF para 2027 (plazo de la DIOT\; por publica
+ rse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: github.co
+ m/Cumplida/datos-fiscales-mx. Material de consulta\; no constituye asesor
+ ía fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración Informativa de Operaciones con Terceros (DIOT) —
+  febrero de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Pago mensual de ISR (RESICO) y pago mensual de IVA — febrero de 2
+ 027
+DESCRIPTION:Periodo: febrero de 2027.\nA más tardar el día 17 del mes inm
+ ediato posterior.\nFundamento: LISR\, artículo 113-E\; LIVA\, artículo 5
+ -D.\nSujeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\;
+  por publicarse).\nCalendario de Cumplida (cumplida.com) con datos abierto
+ s: github.com/Cumplida/datos-fiscales-mx. Material de consulta\; no consti
+ tuye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago mensual de ISR (RESICO) y pago mensual de IVA — febrero 
+ de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-diot-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Declaración Informativa de Operaciones con Terceros (DIOT) — mar
+ zo de 2027
+DESCRIPTION:Periodo: marzo de 2027.\nLa ley fija el día 17 del mes inmedia
+ to posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.
+ 1 de la RMF permitió presentarla durante el mes inmediato posterior\; par
+ a 2027 depende de la RMF para 2027\, que no se ha publicado.\nFundamento: 
+ LIVA\, artículo 32\, fracción VIII\; RMF para 2026\, regla 4.5.1.\nFecha
+  de ley: 2027-04-17\; se corre al día hábil siguiente (CFF\, artículo 1
+ 2) porque 2027-04-17: Sábado\; 2027-04-18: Domingo.\nSujeta a: regla 2.1.
+ 6 de la RMF para 2027 (días inhábiles del SAT\; por publicarse)\; regla 
+ 4.5.1 de la RMF para 2027 (plazo de la DIOT\; por publicarse).\nCalendario
+  de Cumplida (cumplida.com) con datos abiertos: github.com/Cumplida/datos-
+ fiscales-mx. Material de consulta\; no constituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración Informativa de Operaciones con Terceros (DIOT) —
+  marzo de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Pago mensual de ISR (RESICO) y pago mensual de IVA — marzo de 202
+ 7
+DESCRIPTION:Periodo: marzo de 2027.\nA más tardar el día 17 del mes inmed
+ iato posterior.\nFundamento: LISR\, artículo 113-E\; LIVA\, artículo 5-D
+ .\nFecha de ley: 2027-04-17\; se corre al día hábil siguiente (CFF\, art
+ ículo 12) porque 2027-04-17: Sábado\; 2027-04-18: Domingo.\nSujeta a: re
+ gla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por publicarse).
+ \nCalendario de Cumplida (cumplida.com) con datos abiertos: github.com/Cum
+ plida/datos-fiscales-mx. Material de consulta\; no constituye asesoría fi
+ scal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago mensual de ISR (RESICO) y pago mensual de IVA — marzo de
+  2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-anual-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Declaración anual del RESICO de personas físicas (ejercicio 2026)
+DESCRIPTION:Periodo: ejercicio 2026.\nEn el mes de abril del año siguiente
+  al que corresponda la declaración.\nFundamento: LISR\, artículo 113-F.\
+ nSujeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por
+  publicarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: g
+ ithub.com/Cumplida/datos-fiscales-mx. Material de consulta\; no constituye
+  asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración anual del RESICO de personas físicas (ejercicio 2
+ 026)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-diot-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Declaración Informativa de Operaciones con Terceros (DIOT) — abr
+ il de 2027
+DESCRIPTION:Periodo: abril de 2027.\nLa ley fija el día 17 del mes inmedia
+ to posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.
+ 1 de la RMF permitió presentarla durante el mes inmediato posterior\; par
+ a 2027 depende de la RMF para 2027\, que no se ha publicado.\nFundamento: 
+ LIVA\, artículo 32\, fracción VIII\; RMF para 2026\, regla 4.5.1.\nSujet
+ a a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por publi
+ carse)\; regla 4.5.1 de la RMF para 2027 (plazo de la DIOT\; por publicars
+ e).\nCalendario de Cumplida (cumplida.com) con datos abiertos: github.com/
+ Cumplida/datos-fiscales-mx. Material de consulta\; no constituye asesoría
+  fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración Informativa de Operaciones con Terceros (DIOT) —
+  abril de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Pago mensual de ISR (RESICO) y pago mensual de IVA — abril de 202
+ 7
+DESCRIPTION:Periodo: abril de 2027.\nA más tardar el día 17 del mes inmed
+ iato posterior.\nFundamento: LISR\, artículo 113-E\; LIVA\, artículo 5-D
+ .\nSujeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; p
+ or publicarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos:
+  github.com/Cumplida/datos-fiscales-mx. Material de consulta\; no constitu
+ ye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago mensual de ISR (RESICO) y pago mensual de IVA — abril de
+  2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-diot-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Declaración Informativa de Operaciones con Terceros (DIOT) — may
+ o de 2027
+DESCRIPTION:Periodo: mayo de 2027.\nLa ley fija el día 17 del mes inmediat
+ o posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.1
+  de la RMF permitió presentarla durante el mes inmediato posterior\; para
+  2027 depende de la RMF para 2027\, que no se ha publicado.\nFundamento: L
+ IVA\, artículo 32\, fracción VIII\; RMF para 2026\, regla 4.5.1.\nSujeta
+  a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por public
+ arse)\; regla 4.5.1 de la RMF para 2027 (plazo de la DIOT\; por publicarse
+ ).\nCalendario de Cumplida (cumplida.com) con datos abiertos: github.com/C
+ umplida/datos-fiscales-mx. Material de consulta\; no constituye asesoría 
+ fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración Informativa de Operaciones con Terceros (DIOT) —
+  mayo de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Pago mensual de ISR (RESICO) y pago mensual de IVA — mayo de 2027
+DESCRIPTION:Periodo: mayo de 2027.\nA más tardar el día 17 del mes inmedi
+ ato posterior.\nFundamento: LISR\, artículo 113-E\; LIVA\, artículo 5-D.
+ \nSujeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; po
+ r publicarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: 
+ github.com/Cumplida/datos-fiscales-mx. Material de consulta\; no constituy
+ e asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago mensual de ISR (RESICO) y pago mensual de IVA — mayo de 
+ 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-diot-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Declaración Informativa de Operaciones con Terceros (DIOT) — jun
+ io de 2027
+DESCRIPTION:Periodo: junio de 2027.\nLa ley fija el día 17 del mes inmedia
+ to posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.
+ 1 de la RMF permitió presentarla durante el mes inmediato posterior\; par
+ a 2027 depende de la RMF para 2027\, que no se ha publicado.\nFundamento: 
+ LIVA\, artículo 32\, fracción VIII\; RMF para 2026\, regla 4.5.1.\nFecha
+  de ley: 2027-07-17\; se corre al día hábil siguiente (CFF\, artículo 1
+ 2) porque 2027-07-17: Sábado\; 2027-07-18: Domingo.\nSujeta a: regla 2.1.
+ 6 de la RMF para 2027 (días inhábiles del SAT\; por publicarse)\; regla 
+ 4.5.1 de la RMF para 2027 (plazo de la DIOT\; por publicarse).\nCalendario
+  de Cumplida (cumplida.com) con datos abiertos: github.com/Cumplida/datos-
+ fiscales-mx. Material de consulta\; no constituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración Informativa de Operaciones con Terceros (DIOT) —
+  junio de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Pago mensual de ISR (RESICO) y pago mensual de IVA — junio de 202
+ 7
+DESCRIPTION:Periodo: junio de 2027.\nA más tardar el día 17 del mes inmed
+ iato posterior.\nFundamento: LISR\, artículo 113-E\; LIVA\, artículo 5-D
+ .\nFecha de ley: 2027-07-17\; se corre al día hábil siguiente (CFF\, art
+ ículo 12) porque 2027-07-17: Sábado\; 2027-07-18: Domingo.\nSujeta a: re
+ gla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por publicarse).
+ \nCalendario de Cumplida (cumplida.com) con datos abiertos: github.com/Cum
+ plida/datos-fiscales-mx. Material de consulta\; no constituye asesoría fi
+ scal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago mensual de ISR (RESICO) y pago mensual de IVA — junio de
+  2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-diot-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Declaración Informativa de Operaciones con Terceros (DIOT) — jul
+ io de 2027
+DESCRIPTION:Periodo: julio de 2027.\nLa ley fija el día 17 del mes inmedia
+ to posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5.
+ 1 de la RMF permitió presentarla durante el mes inmediato posterior\; par
+ a 2027 depende de la RMF para 2027\, que no se ha publicado.\nFundamento: 
+ LIVA\, artículo 32\, fracción VIII\; RMF para 2026\, regla 4.5.1.\nSujet
+ a a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por publi
+ carse)\; regla 4.5.1 de la RMF para 2027 (plazo de la DIOT\; por publicars
+ e).\nCalendario de Cumplida (cumplida.com) con datos abiertos: github.com/
+ Cumplida/datos-fiscales-mx. Material de consulta\; no constituye asesoría
+  fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración Informativa de Operaciones con Terceros (DIOT) —
+  julio de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Pago mensual de ISR (RESICO) y pago mensual de IVA — julio de 202
+ 7
+DESCRIPTION:Periodo: julio de 2027.\nA más tardar el día 17 del mes inmed
+ iato posterior.\nFundamento: LISR\, artículo 113-E\; LIVA\, artículo 5-D
+ .\nSujeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; p
+ or publicarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos:
+  github.com/Cumplida/datos-fiscales-mx. Material de consulta\; no constitu
+ ye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago mensual de ISR (RESICO) y pago mensual de IVA — julio de
+  2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-diot-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Declaración Informativa de Operaciones con Terceros (DIOT) — ago
+ sto de 2027
+DESCRIPTION:Periodo: agosto de 2027.\nLa ley fija el día 17 del mes inmedi
+ ato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.5
+ .1 de la RMF permitió presentarla durante el mes inmediato posterior\; pa
+ ra 2027 depende de la RMF para 2027\, que no se ha publicado.\nFundamento:
+  LIVA\, artículo 32\, fracción VIII\; RMF para 2026\, regla 4.5.1.\nSuje
+ ta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por publ
+ icarse)\; regla 4.5.1 de la RMF para 2027 (plazo de la DIOT\; por publicar
+ se).\nCalendario de Cumplida (cumplida.com) con datos abiertos: github.com
+ /Cumplida/datos-fiscales-mx. Material de consulta\; no constituye asesorí
+ a fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración Informativa de Operaciones con Terceros (DIOT) —
+  agosto de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Pago mensual de ISR (RESICO) y pago mensual de IVA — agosto de 20
+ 27
+DESCRIPTION:Periodo: agosto de 2027.\nA más tardar el día 17 del mes inme
+ diato posterior.\nFundamento: LISR\, artículo 113-E\; LIVA\, artículo 5-
+ D.\nSujeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; 
+ por publicarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos
+ : github.com/Cumplida/datos-fiscales-mx. Material de consulta\; no constit
+ uye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago mensual de ISR (RESICO) y pago mensual de IVA — agosto d
+ e 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-diot-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Declaración Informativa de Operaciones con Terceros (DIOT) — sep
+ tiembre de 2027
+DESCRIPTION:Periodo: septiembre de 2027.\nLa ley fija el día 17 del mes in
+ mediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla
+  4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior\
+ ; para 2027 depende de la RMF para 2027\, que no se ha publicado.\nFundame
+ nto: LIVA\, artículo 32\, fracción VIII\; RMF para 2026\, regla 4.5.1.\n
+ Fecha de ley: 2027-10-17\; se corre al día hábil siguiente (CFF\, artíc
+ ulo 12) porque 2027-10-17: Domingo.\nSujeta a: regla 2.1.6 de la RMF para 
+ 2027 (días inhábiles del SAT\; por publicarse)\; regla 4.5.1 de la RMF p
+ ara 2027 (plazo de la DIOT\; por publicarse).\nCalendario de Cumplida (cum
+ plida.com) con datos abiertos: github.com/Cumplida/datos-fiscales-mx. Mate
+ rial de consulta\; no constituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración Informativa de Operaciones con Terceros (DIOT) —
+  septiembre de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Pago mensual de ISR (RESICO) y pago mensual de IVA — septiembre d
+ e 2027
+DESCRIPTION:Periodo: septiembre de 2027.\nA más tardar el día 17 del mes 
+ inmediato posterior.\nFundamento: LISR\, artículo 113-E\; LIVA\, artícul
+ o 5-D.\nFecha de ley: 2027-10-17\; se corre al día hábil siguiente (CFF\
+ , artículo 12) porque 2027-10-17: Domingo.\nSujeta a: regla 2.1.6 de la R
+ MF para 2027 (días inhábiles del SAT\; por publicarse).\nCalendario de C
+ umplida (cumplida.com) con datos abiertos: github.com/Cumplida/datos-fisca
+ les-mx. Material de consulta\; no constituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago mensual de ISR (RESICO) y pago mensual de IVA — septiemb
+ re de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-diot-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Declaración Informativa de Operaciones con Terceros (DIOT) — oct
+ ubre de 2027
+DESCRIPTION:Periodo: octubre de 2027.\nLa ley fija el día 17 del mes inmed
+ iato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 4.
+ 5.1 de la RMF permitió presentarla durante el mes inmediato posterior\; p
+ ara 2027 depende de la RMF para 2027\, que no se ha publicado.\nFundamento
+ : LIVA\, artículo 32\, fracción VIII\; RMF para 2026\, regla 4.5.1.\nSuj
+ eta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por pub
+ licarse)\; regla 4.5.1 de la RMF para 2027 (plazo de la DIOT\; por publica
+ rse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: github.co
+ m/Cumplida/datos-fiscales-mx. Material de consulta\; no constituye asesor
+ ía fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración Informativa de Operaciones con Terceros (DIOT) —
+  octubre de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Pago mensual de ISR (RESICO) y pago mensual de IVA — octubre de 2
+ 027
+DESCRIPTION:Periodo: octubre de 2027.\nA más tardar el día 17 del mes inm
+ ediato posterior.\nFundamento: LISR\, artículo 113-E\; LIVA\, artículo 5
+ -D.\nSujeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\;
+  por publicarse).\nCalendario de Cumplida (cumplida.com) con datos abierto
+ s: github.com/Cumplida/datos-fiscales-mx. Material de consulta\; no consti
+ tuye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago mensual de ISR (RESICO) y pago mensual de IVA — octubre 
+ de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-diot-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Declaración Informativa de Operaciones con Terceros (DIOT) — nov
+ iembre de 2027
+DESCRIPTION:Periodo: noviembre de 2027.\nLa ley fija el día 17 del mes inm
+ ediato posterior y esa es la fecha que aquí se muestra. En 2026 la regla 
+ 4.5.1 de la RMF permitió presentarla durante el mes inmediato posterior\;
+  para 2027 depende de la RMF para 2027\, que no se ha publicado.\nFundamen
+ to: LIVA\, artículo 32\, fracción VIII\; RMF para 2026\, regla 4.5.1.\nS
+ ujeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por p
+ ublicarse)\; regla 4.5.1 de la RMF para 2027 (plazo de la DIOT\; por publi
+ carse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: github.
+ com/Cumplida/datos-fiscales-mx. Material de consulta\; no constituye aseso
+ ría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Declaración Informativa de Operaciones con Terceros (DIOT) —
+  noviembre de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-resico-resico@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Pago mensual de ISR (RESICO) y pago mensual de IVA — noviembre de
+  2027
+DESCRIPTION:Periodo: noviembre de 2027.\nA más tardar el día 17 del mes i
+ nmediato posterior.\nFundamento: LISR\, artículo 113-E\; LIVA\, artículo
+  5-D.\nSujeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT
+ \; por publicarse).\nCalendario de Cumplida (cumplida.com) con datos abier
+ tos: github.com/Cumplida/datos-fiscales-mx. Material de consulta\; no cons
+ tituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago mensual de ISR (RESICO) y pago mensual de IVA — noviembr
+ e de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -4,6 +4,17 @@ Cada versión se nombra por su fecha de consulta de las fuentes oficiales.
 
 ## Sin publicar
 
+## 2026-12-01
+
+Tablas e indicadores de 2026 y lo publicado para 2027, calendario fiscal 2027, libro de Excel y página para consultarlos.
+
+- Tarifas del ISR del Anexo 8 de la RMF para 2026: diaria, semanal, decenal, quincenal, mensual y anual (ejercicios 2025 y 2026).
+- RESICO de personas físicas: tabla mensual de 2027 y tabla anual de 2026 y 2027, con la reforma del DOF del 13 de noviembre de 2026.
+- Subsidio para el empleo de 2026, UMA 2025 y 2026, salarios mínimos de 2026, cuotas del IMSS e INFONAVIT de 2026 y 2027 y tipo de cambio del DOF desde enero de 2025.
+- Lo que aún no se publica para 2027 (Anexo 8, UMA, salarios mínimos, subsidio, reglas 2.1.6 y 4.5.1) va en `por_publicarse`, sin estimar.
+- Calendario fiscal 2027: 72 fechas por régimen en JSON, CSV, iCalendar (general y por régimen) y PDF de una hoja por mes.
+- `tablas-fiscales-2026-2027.xlsx`, esquemas JSON, pruebas en GitHub Actions y página en GitHub Pages.
+
 ## 2026-11-19
 
 Primera versión.

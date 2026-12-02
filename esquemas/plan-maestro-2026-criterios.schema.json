@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Cumplida/datos-fiscales-mx/blob/main/esquemas/plan-maestro-2026-criterios.schema.json",
+  "title": "Plan Maestro 2026 del SAT: las once conductas por las que se auditará principalmente",
+  "type": "object",
+  "required": [
+    "titulo",
+    "descripcion",
+    "documento",
+    "nota",
+    "fecha_de_consulta",
+    "licencia",
+    "registros"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "descripcion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "documento": {
+      "type": "object",
+      "required": [
+        "url",
+        "pagina",
+        "sha256_del_pdf",
+        "paginas",
+        "comunicado",
+        "tambien_en"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^https://"
+        },
+        "pagina": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256_del_pdf": {
+          "type": "string",
+          "minLength": 1
+        },
+        "paginas": {
+          "type": "integer"
+        },
+        "comunicado": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tambien_en": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "nota": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fecha_de_consulta": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "licencia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "registros": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "numero",
+          "clave",
+          "conducta",
+          "fuente",
+          "url",
+          "fecha_de_publicacion"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "numero": {
+            "type": "integer"
+          },
+          "clave": {
+            "type": "string",
+            "minLength": 1
+          },
+          "conducta": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fuente": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^https://"
+          },
+          "fecha_de_publicacion": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

@@ -1,0 +1,298 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cumplida//datos-fiscales-mx//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calendario fiscal 2027 · Patrones (retenciones de salarios y 
+ PTU) · Cumplida
+X-WR-TIMEZONE:America/Mexico_City
+X-WR-CALDESC:Obligaciones fiscales de 2027 con su fundamento. Fuente: githu
+ b.com/Cumplida/datos-fiscales-mx
+REFRESH-INTERVAL;VALUE=DURATION:P1W
+X-PUBLISHED-TTL:P1W
+BEGIN:VEVENT
+UID:2027-01-retenciones-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Entero de retenciones de ISR por salarios — diciembre de 2026
+DESCRIPTION:Periodo: diciembre de 2026.\nA más tardar el día 17 de cada m
+ es\, las retenciones del mes anterior.\nFundamento: LISR\, artículo 96.\n
+ Fecha de ley: 2027-01-17\; se corre al día hábil siguiente (CFF\, artíc
+ ulo 12) porque 2027-01-17: Domingo.\nSujeta a: regla 2.1.6 de la RMF para 
+ 2027 (días inhábiles del SAT\; por publicarse).\nCalendario de Cumplida 
+ (cumplida.com) con datos abiertos: github.com/Cumplida/datos-fiscales-mx. 
+ Material de consulta\; no constituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entero de retenciones de ISR por salarios — diciembre de 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-retenciones-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Entero de retenciones de ISR por salarios — enero de 2027
+DESCRIPTION:Periodo: enero de 2027.\nA más tardar el día 17 de cada mes\,
+  las retenciones del mes anterior.\nFundamento: LISR\, artículo 96.\nSuje
+ ta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por publ
+ icarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: github
+ .com/Cumplida/datos-fiscales-mx. Material de consulta\; no constituye ases
+ oría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entero de retenciones de ISR por salarios — enero de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-retenciones-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Entero de retenciones de ISR por salarios — febrero de 2027
+DESCRIPTION:Periodo: febrero de 2027.\nA más tardar el día 17 de cada mes
+ \, las retenciones del mes anterior.\nFundamento: LISR\, artículo 96.\nSu
+ jeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por pu
+ blicarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: gith
+ ub.com/Cumplida/datos-fiscales-mx. Material de consulta\; no constituye as
+ esoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entero de retenciones de ISR por salarios — febrero de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-retenciones-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Entero de retenciones de ISR por salarios — marzo de 2027
+DESCRIPTION:Periodo: marzo de 2027.\nA más tardar el día 17 de cada mes\,
+  las retenciones del mes anterior.\nFundamento: LISR\, artículo 96.\nFech
+ a de ley: 2027-04-17\; se corre al día hábil siguiente (CFF\, artículo 
+ 12) porque 2027-04-17: Sábado\; 2027-04-18: Domingo.\nSujeta a: regla 2.1
+ .6 de la RMF para 2027 (días inhábiles del SAT\; por publicarse).\nCalen
+ dario de Cumplida (cumplida.com) con datos abiertos: github.com/Cumplida/d
+ atos-fiscales-mx. Material de consulta\; no constituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entero de retenciones de ISR por salarios — marzo de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-retenciones-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Entero de retenciones de ISR por salarios — abril de 2027
+DESCRIPTION:Periodo: abril de 2027.\nA más tardar el día 17 de cada mes\,
+  las retenciones del mes anterior.\nFundamento: LISR\, artículo 96.\nSuje
+ ta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por publ
+ icarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: github
+ .com/Cumplida/datos-fiscales-mx. Material de consulta\; no constituye ases
+ oría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entero de retenciones de ISR por salarios — abril de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-ptu-personas-morales-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Pago de la PTU: patrones personas morales (ejercicio 2026)
+DESCRIPTION:Periodo: ejercicio 2026.\nDentro de los sesenta días siguiente
+ s a la fecha en que deba pagarse el impuesto anual (31 de marzo de 2027). 
+ El día sesenta cae en domingo: la Ley Federal del Trabajo no prevé corre
+ rlo al día hábil siguiente\, así que conviene pagar antes.\nFundamento:
+  LFT\, artículo 122\; LISR\, artículo 76\, fracción V.\nCalendario de C
+ umplida (cumplida.com) con datos abiertos: github.com/Cumplida/datos-fisca
+ les-mx. Material de consulta\; no constituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago de la PTU: patrones personas morales (ejercicio 2026)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-retenciones-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Entero de retenciones de ISR por salarios — mayo de 2027
+DESCRIPTION:Periodo: mayo de 2027.\nA más tardar el día 17 de cada mes\, 
+ las retenciones del mes anterior.\nFundamento: LISR\, artículo 96.\nSujet
+ a a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por publi
+ carse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: github.
+ com/Cumplida/datos-fiscales-mx. Material de consulta\; no constituye aseso
+ ría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entero de retenciones de ISR por salarios — mayo de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-ptu-personas-fisicas-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Pago de la PTU: patrones personas físicas (ejercicio 2026)
+DESCRIPTION:Periodo: ejercicio 2026.\nDentro de los sesenta días siguiente
+ s a la fecha en que deba pagarse el impuesto anual (30 de abril de 2027).\
+ nFundamento: LFT\, artículo 122\; LISR\, artículo 150.\nCalendario de Cu
+ mplida (cumplida.com) con datos abiertos: github.com/Cumplida/datos-fiscal
+ es-mx. Material de consulta\; no constituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pago de la PTU: patrones personas físicas (ejercicio 2026)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-retenciones-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Entero de retenciones de ISR por salarios — junio de 2027
+DESCRIPTION:Periodo: junio de 2027.\nA más tardar el día 17 de cada mes\,
+  las retenciones del mes anterior.\nFundamento: LISR\, artículo 96.\nFech
+ a de ley: 2027-07-17\; se corre al día hábil siguiente (CFF\, artículo 
+ 12) porque 2027-07-17: Sábado\; 2027-07-18: Domingo.\nSujeta a: regla 2.1
+ .6 de la RMF para 2027 (días inhábiles del SAT\; por publicarse).\nCalen
+ dario de Cumplida (cumplida.com) con datos abiertos: github.com/Cumplida/d
+ atos-fiscales-mx. Material de consulta\; no constituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entero de retenciones de ISR por salarios — junio de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-retenciones-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Entero de retenciones de ISR por salarios — julio de 2027
+DESCRIPTION:Periodo: julio de 2027.\nA más tardar el día 17 de cada mes\,
+  las retenciones del mes anterior.\nFundamento: LISR\, artículo 96.\nSuje
+ ta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por publ
+ icarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: github
+ .com/Cumplida/datos-fiscales-mx. Material de consulta\; no constituye ases
+ oría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entero de retenciones de ISR por salarios — julio de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-retenciones-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Entero de retenciones de ISR por salarios — agosto de 2027
+DESCRIPTION:Periodo: agosto de 2027.\nA más tardar el día 17 de cada mes\
+ , las retenciones del mes anterior.\nFundamento: LISR\, artículo 96.\nSuj
+ eta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por pub
+ licarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: githu
+ b.com/Cumplida/datos-fiscales-mx. Material de consulta\; no constituye ase
+ soría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entero de retenciones de ISR por salarios — agosto de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-retenciones-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Entero de retenciones de ISR por salarios — septiembre de 2027
+DESCRIPTION:Periodo: septiembre de 2027.\nA más tardar el día 17 de cada 
+ mes\, las retenciones del mes anterior.\nFundamento: LISR\, artículo 96.\
+ nFecha de ley: 2027-10-17\; se corre al día hábil siguiente (CFF\, artí
+ culo 12) porque 2027-10-17: Domingo.\nSujeta a: regla 2.1.6 de la RMF para
+  2027 (días inhábiles del SAT\; por publicarse).\nCalendario de Cumplida
+  (cumplida.com) con datos abiertos: github.com/Cumplida/datos-fiscales-mx.
+  Material de consulta\; no constituye asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entero de retenciones de ISR por salarios — septiembre de 202
+ 7
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-retenciones-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Entero de retenciones de ISR por salarios — octubre de 2027
+DESCRIPTION:Periodo: octubre de 2027.\nA más tardar el día 17 de cada mes
+ \, las retenciones del mes anterior.\nFundamento: LISR\, artículo 96.\nSu
+ jeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por pu
+ blicarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: gith
+ ub.com/Cumplida/datos-fiscales-mx. Material de consulta\; no constituye as
+ esoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entero de retenciones de ISR por salarios — octubre de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-retenciones-patrones@datos-fiscales-mx.cumplida.com
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:Entero de retenciones de ISR por salarios — noviembre de 2027
+DESCRIPTION:Periodo: noviembre de 2027.\nA más tardar el día 17 de cada m
+ es\, las retenciones del mes anterior.\nFundamento: LISR\, artículo 96.\n
+ Sujeta a: regla 2.1.6 de la RMF para 2027 (días inhábiles del SAT\; por 
+ publicarse).\nCalendario de Cumplida (cumplida.com) con datos abiertos: gi
+ thub.com/Cumplida/datos-fiscales-mx. Material de consulta\; no constituye 
+ asesoría fiscal.
+URL:https://cumplida.com/plazos/calendario-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entero de retenciones de ISR por salarios — noviembre de 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

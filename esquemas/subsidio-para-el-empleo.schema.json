@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Cumplida/datos-fiscales-mx/blob/main/esquemas/subsidio-para-el-empleo.schema.json",
+  "title": "Subsidio para el empleo",
+  "type": "object",
+  "required": [
+    "titulo",
+    "descripcion",
+    "fundamento",
+    "fecha_de_consulta",
+    "licencia",
+    "por_publicarse",
+    "registros"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "descripcion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fundamento": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fecha_de_consulta": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "licencia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "por_publicarse": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "que",
+          "donde",
+          "cuando"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "que": {
+            "type": "string",
+            "minLength": 1
+          },
+          "donde": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cuando": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "registros": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "vigente_desde",
+          "vigente_hasta",
+          "porcentaje_de_la_uma_mensual",
+          "uma_mensual_mxn",
+          "uma_del_anio",
+          "subsidio_mensual_mxn",
+          "subsidio_diario_mxn",
+          "ingreso_mensual_maximo_mxn",
+          "fuente",
+          "url",
+          "fecha_de_publicacion"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "vigente_desde": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "vigente_hasta": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "porcentaje_de_la_uma_mensual": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "uma_mensual_mxn": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "uma_del_anio": {
+            "type": "integer"
+          },
+          "subsidio_mensual_mxn": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "subsidio_diario_mxn": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "ingreso_mensual_maximo_mxn": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^-?\\d+(\\.\\d+)?$"
+          },
+          "fuente": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^https://"
+          },
+          "fecha_de_publicacion": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

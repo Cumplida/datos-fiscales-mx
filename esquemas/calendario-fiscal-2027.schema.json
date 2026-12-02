@@ -1,0 +1,238 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Cumplida/datos-fiscales-mx/blob/main/esquemas/calendario-fiscal-2027.schema.json",
+  "title": "Calendario fiscal 2027",
+  "type": "object",
+  "required": [
+    "titulo",
+    "descripcion",
+    "aviso",
+    "fundamento_del_corrimiento",
+    "calculado_con",
+    "fecha_de_consulta",
+    "licencia",
+    "pagina",
+    "regimenes",
+    "calendarios_ics",
+    "registros"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "titulo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "descripcion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aviso": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fundamento_del_corrimiento": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "referencia",
+          "url"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "referencia": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^https://"
+          }
+        }
+      }
+    },
+    "calculado_con": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fecha_de_consulta": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "licencia": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pagina": {
+      "type": "string",
+      "minLength": 1
+    },
+    "regimenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "nombre",
+          "descripcion"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nombre": {
+            "type": "string",
+            "minLength": 1
+          },
+          "descripcion": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "calendarios_ics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "nombre",
+          "archivo",
+          "eventos"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nombre": {
+            "type": "string",
+            "minLength": 1
+          },
+          "archivo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "eventos": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "registros": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "fecha",
+          "fecha_de_ley",
+          "dia_de_la_semana",
+          "corrida",
+          "motivo_del_corrimiento",
+          "obligacion",
+          "periodo",
+          "frecuencia",
+          "regimenes",
+          "plazo_en_ley",
+          "fundamento",
+          "computo",
+          "sujeta_a"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fecha": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "fecha_de_ley": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "dia_de_la_semana": {
+            "type": "string",
+            "minLength": 1
+          },
+          "corrida": {
+            "type": "boolean"
+          },
+          "motivo_del_corrimiento": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "obligacion": {
+            "type": "string",
+            "minLength": 1
+          },
+          "periodo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "frecuencia": {
+            "type": "string",
+            "minLength": 1
+          },
+          "regimenes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "plazo_en_ley": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fundamento": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "referencia",
+                "url"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "referencia": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^https://"
+                }
+              }
+            }
+          },
+          "computo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sujeta_a": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}
